@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:26:04.502Z",
+  "generatedAt": "2026-12-01T12:00:17.563Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -7,32 +7,15 @@
   },
   "items": [
     {
-      "id": "gh-1466635339",
-      "source": "GitHub",
-      "title": "EL4CTEO/fast-anything",
-      "summary": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "language": "Rust",
-      "stars": 4957,
-      "points": 0,
-      "comments": 16,
-      "publishedAt": "2026-11-21T14:40:27Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
       "id": "gh-1471422729",
       "source": "GitHub",
       "title": "alesha-pro/llm.asm",
       "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "language": "Python",
-      "stars": 3790,
+      "language": "Assembly",
+      "stars": 4415,
       "points": 0,
-      "comments": 34,
+      "comments": 30,
       "publishedAt": "2026-11-25T07:28:51Z",
       "tags": [
         "模型 / 推理加速"
@@ -43,33 +26,16 @@
       "id": "gh-1471624301",
       "source": "GitHub",
       "title": "nexu-io/opengame",
-      "summary": "The Super Game Agent — build & monetize your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Ship 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "language": "TypeScript",
-      "stars": 3738,
+      "stars": 4376,
       "points": 0,
-      "comments": 86,
+      "comments": 93,
       "publishedAt": "2026-11-25T10:35:45Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1466700014",
-      "source": "GitHub",
-      "title": "qianyiai/KuroCat",
-      "summary": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-      "url": "https://github.com/qianyiai/KuroCat",
-      "language": "Rust",
-      "stars": 2150,
-      "points": 0,
-      "comments": 68,
-      "publishedAt": "2026-11-21T15:49:31Z",
-      "tags": [
-        "MCP / 协议生态",
-        "AI 编程工具"
       ],
       "alphaScore": 100
     },
@@ -80,28 +46,11 @@
       "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "language": "Python",
-      "stars": 2148,
+      "stars": 3432,
       "points": 0,
-      "comments": 17,
+      "comments": 15,
       "publishedAt": "2026-11-26T17:53:07Z",
       "tags": [
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1466035287",
-      "source": "GitHub",
-      "title": "xikhar/papercraft",
-      "summary": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-      "url": "https://github.com/xikhar/papercraft",
-      "language": "JavaScript",
-      "stars": 1816,
-      "points": 0,
-      "comments": 2,
-      "publishedAt": "2026-11-21T00:29:56Z",
-      "tags": [
-        "Agent / 自动化",
         "MCP / 协议生态"
       ],
       "alphaScore": 100
@@ -113,29 +62,13 @@
       "summary": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
       "url": "https://github.com/clipy-recorder/clipy",
       "language": "Rust",
-      "stars": 1474,
+      "stars": 1776,
       "points": 0,
-      "comments": 507,
+      "comments": 349,
       "publishedAt": "2026-11-22T16:08:49Z",
       "tags": [
         "Agent / 自动化",
         "AI 编程工具"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1473475459",
-      "source": "GitHub",
-      "title": "sol1560/Captae",
-      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "url": "https://github.com/sol1560/Captae",
-      "language": "Rust",
-      "stars": 1267,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-11-26T17:28:47Z",
-      "tags": [
-        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -146,12 +79,28 @@
       "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
       "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
       "language": "C++",
-      "stars": 1216,
+      "stars": 1686,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-11-27T15:17:56Z",
       "tags": [
         "前沿开源"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1473475459",
+      "source": "GitHub",
+      "title": "sol1560/Captae",
+      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "url": "https://github.com/sol1560/Captae",
+      "language": "Rust",
+      "stars": 1612,
+      "points": 0,
+      "comments": 5,
+      "publishedAt": "2026-11-26T17:28:47Z",
+      "tags": [
+        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -162,15 +111,15 @@
       "summary": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
       "url": "https://github.com/erkamyaman/safe-anything",
       "language": "Rust",
-      "stars": 884,
+      "stars": 940,
       "points": 0,
-      "comments": 3,
+      "comments": 7,
       "publishedAt": "2026-11-22T16:44:10Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 97
+      "alphaScore": 98
     },
     {
       "id": "gh-1468140561",
@@ -179,31 +128,14 @@
       "summary": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
       "url": "https://github.com/chanke17/KuroCat",
       "language": "C++",
-      "stars": 872,
+      "stars": 933,
       "points": 0,
-      "comments": 23,
+      "comments": 8,
       "publishedAt": "2026-11-23T01:06:18Z",
       "tags": [
         "MCP / 协议生态"
       ],
-      "alphaScore": 97
-    },
-    {
-      "id": "gh-1466272233",
-      "source": "GitHub",
-      "title": "w01fb0ss/PiBot",
-      "summary": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-      "url": "https://github.com/w01fb0ss/PiBot",
-      "language": "TypeScript",
-      "stars": 748,
-      "points": 0,
-      "comments": 9,
-      "publishedAt": "2026-11-21T06:54:24Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 95
+      "alphaScore": 98
     },
     {
       "id": "gh-1471546451",
@@ -212,7 +144,7 @@
       "summary": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
       "url": "https://github.com/Moh4696/inkworks-skill",
       "language": "JavaScript",
-      "stars": 653,
+      "stars": 715,
       "points": 0,
       "comments": 1,
       "publishedAt": "2026-11-25T09:26:33Z",
@@ -220,24 +152,7 @@
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 93
-    },
-    {
-      "id": "gh-1466927775",
-      "source": "GitHub",
-      "title": "Developing-Gamer/agent-sim",
-      "summary": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
-      "url": "https://github.com/Developing-Gamer/agent-sim",
-      "language": "Rust",
-      "stars": 645,
-      "points": 0,
-      "comments": 4,
-      "publishedAt": "2026-11-21T20:26:12Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 93
+      "alphaScore": 94
     },
     {
       "id": "gh-1469261775",
@@ -246,15 +161,96 @@
       "summary": "Version control for video projects made with coding agents",
       "url": "https://github.com/agentnativeinc/v2",
       "language": "Go",
-      "stars": 517,
+      "stars": 604,
       "points": 0,
-      "comments": 6,
+      "comments": 13,
       "publishedAt": "2026-11-23T20:15:22Z",
       "tags": [
         "Agent / 自动化",
         "AI 编程工具"
       ],
-      "alphaScore": 90
+      "alphaScore": 92
+    },
+    {
+      "id": "gh-1474678664",
+      "source": "GitHub",
+      "title": "Root0ne/gguf-radar",
+      "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "language": "Python",
+      "stars": 561,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-11-27T16:43:35Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 91
+    },
+    {
+      "id": "gh-1470949993",
+      "source": "GitHub",
+      "title": "xuliang2024/video-watermark-remover",
+      "summary": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing.",
+      "url": "https://github.com/xuliang2024/video-watermark-remover",
+      "language": "TypeScript",
+      "stars": 556,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-11-24T22:48:47Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 91
+    },
+    {
+      "id": "gh-1477145361",
+      "source": "GitHub",
+      "title": "Graysons504/liveportrait-webui",
+      "summary": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
+      "url": "https://github.com/Graysons504/liveportrait-webui",
+      "language": "Python",
+      "stars": 510,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-11-29T23:11:10Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 89
+    },
+    {
+      "id": "gh-1477320751",
+      "source": "GitHub",
+      "title": "mays69426/oobabooga-webui",
+      "summary": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
+      "url": "https://github.com/mays69426/oobabooga-webui",
+      "language": "Python",
+      "stars": 500,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-11-30T03:35:52Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 89
+    },
+    {
+      "id": "gh-1468977659",
+      "source": "GitHub",
+      "title": "EL4CTEO/shrink-anything",
+      "summary": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+      "url": "https://github.com/EL4CTEO/shrink-anything",
+      "language": "Rust",
+      "stars": 478,
+      "points": 0,
+      "comments": 4,
+      "publishedAt": "2026-11-23T15:55:48Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 89
     }
   ]
 }

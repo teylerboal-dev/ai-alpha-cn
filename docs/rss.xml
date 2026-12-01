@@ -4,13 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Mon, 30 Nov 2026 04:26:04 GMT</lastBuildDate>
-    <item>
-      <title>[GitHub] EL4CTEO/fast-anything</title>
-      <link>https://github.com/EL4CTEO/fast-anything</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.</description>
-      <pubDate>Sat, 21 Nov 2026 14:40:27 GMT</pubDate>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:17 GMT</lastBuildDate>
     <item>
       <title>[GitHub] alesha-pro/llm.asm</title>
       <link>https://github.com/alesha-pro/llm.asm</link>
@@ -20,14 +14,8 @@
     <item>
       <title>[GitHub] nexu-io/opengame</title>
       <link>https://github.com/nexu-io/opengame</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · The Super Game Agent — build &amp; monetize your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Ship 3D games, playable ads &amp; mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.</description>
+      <description>Agent / 自动化 / MCP / 协议生态 · The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more).</description>
       <pubDate>Wed, 25 Nov 2026 10:35:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] qianyiai/KuroCat</title>
-      <link>https://github.com/qianyiai/KuroCat</link>
-      <description>MCP / 协议生态 / AI 编程工具 · KuroCat — Free open-source 3D/2D desktop typing cat &amp; AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫</description>
-      <pubDate>Sat, 21 Nov 2026 15:49:31 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] gary23w/f-ck_data_brokers</title>
@@ -36,28 +24,22 @@
       <pubDate>Thu, 26 Nov 2026 17:53:07 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] xikhar/papercraft</title>
-      <link>https://github.com/xikhar/papercraft</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style</description>
-      <pubDate>Sat, 21 Nov 2026 00:29:56 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] clipy-recorder/clipy</title>
       <link>https://github.com/clipy-recorder/clipy</link>
       <description>Agent / 自动化 / AI 编程工具 · The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.</description>
       <pubDate>Sun, 22 Nov 2026 16:08:49 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] sol1560/Captae</title>
-      <link>https://github.com/sol1560/Captae</link>
-      <description>MCP / 协议生态 · Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants</description>
-      <pubDate>Thu, 26 Nov 2026 17:28:47 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] Red2076-arch/waifu2x-image-upscaler-windows</title>
       <link>https://github.com/Red2076-arch/waifu2x-image-upscaler-windows</link>
       <description>前沿开源 · Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.</description>
       <pubDate>Fri, 27 Nov 2026 15:17:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] sol1560/Captae</title>
+      <link>https://github.com/sol1560/Captae</link>
+      <description>MCP / 协议生态 · Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants</description>
+      <pubDate>Thu, 26 Nov 2026 17:28:47 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] erkamyaman/safe-anything</title>
@@ -72,28 +54,46 @@
       <pubDate>Mon, 23 Nov 2026 01:06:18 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] w01fb0ss/PiBot</title>
-      <link>https://github.com/w01fb0ss/PiBot</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.</description>
-      <pubDate>Sat, 21 Nov 2026 06:54:24 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] Moh4696/inkworks-skill</title>
       <link>https://github.com/Moh4696/inkworks-skill</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.</description>
       <pubDate>Wed, 25 Nov 2026 09:26:33 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] Developing-Gamer/agent-sim</title>
-      <link>https://github.com/Developing-Gamer/agent-sim</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · iOS simulators for AI agents, on Linux. The agent layer for x86Sim.</description>
-      <pubDate>Sat, 21 Nov 2026 20:26:12 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] agentnativeinc/v2</title>
       <link>https://github.com/agentnativeinc/v2</link>
       <description>Agent / 自动化 / AI 编程工具 · Version control for video projects made with coding agents</description>
       <pubDate>Mon, 23 Nov 2026 20:15:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] Root0ne/gguf-radar</title>
+      <link>https://github.com/Root0ne/gguf-radar</link>
+      <description>模型 / 推理加速 · Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</description>
+      <pubDate>Fri, 27 Nov 2026 16:43:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] xuliang2024/video-watermark-remover</title>
+      <link>https://github.com/xuliang2024/video-watermark-remover</link>
+      <description>前沿开源 · 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover &amp; Hardcoded Subtitle Remover: remove watermark from video, erase logos &amp; embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance &amp; YouTube. Open-source self-hosted studio: 31-language video translation &amp; dubbing.</description>
+      <pubDate>Tue, 24 Nov 2026 22:48:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] Graysons504/liveportrait-webui</title>
+      <link>https://github.com/Graysons504/liveportrait-webui</link>
+      <description>前沿开源 · LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui</description>
+      <pubDate>Sun, 29 Nov 2026 23:11:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] mays69426/oobabooga-webui</title>
+      <link>https://github.com/mays69426/oobabooga-webui</link>
+      <description>模型 / 推理加速 · Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga</description>
+      <pubDate>Mon, 30 Nov 2026 03:35:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] EL4CTEO/shrink-anything</title>
+      <link>https://github.com/EL4CTEO/shrink-anything</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.</description>
+      <pubDate>Mon, 23 Nov 2026 15:55:48 GMT</pubDate>
     </item>
   </channel>
 </rss>
