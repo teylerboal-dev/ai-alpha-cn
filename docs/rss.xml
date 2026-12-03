@@ -4,7 +4,13 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Wed, 02 Dec 2026 18:23:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:14:00 GMT</lastBuildDate>
+    <item>
+      <title>[GitHub] alesha-pro/llm.asm</title>
+      <link>https://github.com/alesha-pro/llm.asm</link>
+      <description>模型 / 推理加速 · Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.</description>
+      <pubDate>Wed, 25 Nov 2026 07:28:51 GMT</pubDate>
+    </item>
     <item>
       <title>[GitHub] nexu-io/opengame</title>
       <link>https://github.com/nexu-io/opengame</link>
@@ -12,10 +18,10 @@
       <pubDate>Wed, 25 Nov 2026 10:35:45 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] alesha-pro/llm.asm</title>
-      <link>https://github.com/alesha-pro/llm.asm</link>
-      <description>模型 / 推理加速 · Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.</description>
-      <pubDate>Wed, 25 Nov 2026 07:28:51 GMT</pubDate>
+      <title>[GitHub] wrong-nebula/forma</title>
+      <link>https://github.com/wrong-nebula/forma</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</description>
+      <pubDate>Wed, 02 Dec 2026 18:09:07 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] gary23w/f-ck_data_brokers</title>
@@ -30,10 +36,10 @@
       <pubDate>Thu, 26 Nov 2026 17:28:47 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] chanke17/KuroCat</title>
-      <link>https://github.com/chanke17/KuroCat</link>
-      <description>MCP / 协议生态 · KuroCat — Free open-source native desktop cat pet &amp; OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）</description>
-      <pubDate>Mon, 23 Nov 2026 01:06:18 GMT</pubDate>
+      <title>[GitHub] paipiange/uncensored-nsfw-ai-zh</title>
+      <link>https://github.com/paipiange/uncensored-nsfw-ai-zh</link>
+      <description>前沿开源 · 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）</description>
+      <pubDate>Tue, 01 Dec 2026 11:45:03 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] Moh4696/inkworks-skill</title>
@@ -42,34 +48,28 @@
       <pubDate>Wed, 25 Nov 2026 09:26:33 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] paipiange/uncensored-nsfw-ai-zh</title>
-      <link>https://github.com/paipiange/uncensored-nsfw-ai-zh</link>
-      <description>前沿开源 · 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）</description>
-      <pubDate>Tue, 01 Dec 2026 11:45:03 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] sherwinvishesh/clara</title>
       <link>https://github.com/sherwinvishesh/clara</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.</description>
       <pubDate>Thu, 26 Nov 2026 23:46:06 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] agentnativeinc/v2</title>
-      <link>https://github.com/agentnativeinc/v2</link>
-      <description>Agent / 自动化 / AI 编程工具 · Version control for video projects made with coding agents</description>
-      <pubDate>Mon, 23 Nov 2026 20:15:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] xuliang2024/video-watermark-remover</title>
-      <link>https://github.com/xuliang2024/video-watermark-remover</link>
-      <description>前沿开源 · 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover &amp; Hardcoded Subtitle Remover: remove watermark from video, erase logos &amp; embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance &amp; YouTube. Open-source self-hosted studio: 31-language video translation &amp; dubbing.</description>
-      <pubDate>Tue, 24 Nov 2026 22:48:47 GMT</pubDate>
+      <title>[GitHub] finiteloop/truss</title>
+      <link>https://github.com/finiteloop/truss</link>
+      <description>Agent / 自动化 · Truss is a programming language designed for agent-written software</description>
+      <pubDate>Mon, 30 Nov 2026 05:06:40 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] Root0ne/gguf-radar</title>
       <link>https://github.com/Root0ne/gguf-radar</link>
       <description>模型 / 推理加速 · Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</description>
       <pubDate>Fri, 27 Nov 2026 16:43:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] xuliang2024/video-watermark-remover</title>
+      <link>https://github.com/xuliang2024/video-watermark-remover</link>
+      <description>前沿开源 · 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover &amp; Hardcoded Subtitle Remover: remove watermark from video, erase logos &amp; embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance &amp; YouTube. Open-source self-hosted studio: 31-language video translation &amp; dubbing.</description>
+      <pubDate>Tue, 24 Nov 2026 22:48:47 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] mocasus/unprompted</title>
@@ -84,16 +84,16 @@
       <pubDate>Fri, 27 Nov 2026 22:17:06 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] EL4CTEO/shrink-anything</title>
-      <link>https://github.com/EL4CTEO/shrink-anything</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.</description>
-      <pubDate>Mon, 23 Nov 2026 15:55:48 GMT</pubDate>
+      <title>[GitHub] NebuSec/ArtexPot</title>
+      <link>https://github.com/NebuSec/ArtexPot</link>
+      <description>Agent / 自动化 · Honeypots that hack the hacking agent back</description>
+      <pubDate>Mon, 30 Nov 2026 23:33:35 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] Graysons504/liveportrait-webui</title>
-      <link>https://github.com/Graysons504/liveportrait-webui</link>
-      <description>前沿开源 · LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui</description>
-      <pubDate>Sun, 29 Nov 2026 23:11:10 GMT</pubDate>
+      <title>[GitHub] brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</title>
+      <link>https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</link>
+      <description>Agent / 自动化 / 模型 / 推理加速 · Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.</description>
+      <pubDate>Tue, 24 Nov 2026 02:39:01 GMT</pubDate>
     </item>
   </channel>
 </rss>

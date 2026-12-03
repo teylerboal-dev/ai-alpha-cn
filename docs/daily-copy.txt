@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-02）
+🔥 海外 AI 一手信息差日报（2026-12-03）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】nexu-io/opengame（⭐ 4889）
-   The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, 
-   https://github.com/nexu-io/opengame
-
-2. 【模型 / 推理加速】alesha-pro/llm.asm（⭐ 4793）
+1. 【模型 / 推理加速】alesha-pro/llm.asm（⭐ 5518）
    Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Brai
    https://github.com/alesha-pro/llm.asm
 
-3. 【MCP / 协议生态】gary23w/f-ck_data_brokers（⭐ 3987）
+2. 【Agent / 自动化】nexu-io/opengame（⭐ 5203）
+   The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, 
+   https://github.com/nexu-io/opengame
+
+3. 【Agent / 自动化】wrong-nebula/forma（⭐ 4762）
+   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP se
+   https://github.com/wrong-nebula/forma
+
+4. 【MCP / 协议生态】gary23w/f-ck_data_brokers（⭐ 4352）
    f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data bro
    https://github.com/gary23w/f-ck_data_brokers
 
-4. 【MCP / 协议生态】sol1560/Captae（⭐ 1767）
+5. 【MCP / 协议生态】sol1560/Captae（⭐ 1827）
    Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server fo
    https://github.com/sol1560/Captae
-
-5. 【MCP / 协议生态】chanke17/KuroCat（⭐ 973）
-   KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免
-   https://github.com/chanke17/KuroCat
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
