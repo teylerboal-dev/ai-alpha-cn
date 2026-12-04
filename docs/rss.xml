@@ -4,7 +4,13 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 22:14:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:37:57 GMT</lastBuildDate>
+    <item>
+      <title>[GitHub] wrong-nebula/forma</title>
+      <link>https://github.com/wrong-nebula/forma</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</description>
+      <pubDate>Wed, 02 Dec 2026 18:09:07 GMT</pubDate>
+    </item>
     <item>
       <title>[GitHub] alesha-pro/llm.asm</title>
       <link>https://github.com/alesha-pro/llm.asm</link>
@@ -16,12 +22,6 @@
       <link>https://github.com/nexu-io/opengame</link>
       <description>Agent / 自动化 / MCP / 协议生态 · The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more).</description>
       <pubDate>Wed, 25 Nov 2026 10:35:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] wrong-nebula/forma</title>
-      <link>https://github.com/wrong-nebula/forma</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</description>
-      <pubDate>Wed, 02 Dec 2026 18:09:07 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] gary23w/f-ck_data_brokers</title>
@@ -60,16 +60,16 @@
       <pubDate>Mon, 30 Nov 2026 05:06:40 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] NebuSec/ArtexPot</title>
+      <link>https://github.com/NebuSec/ArtexPot</link>
+      <description>Agent / 自动化 · Honeypots that hack the hacking agent back</description>
+      <pubDate>Mon, 30 Nov 2026 23:33:35 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] Root0ne/gguf-radar</title>
       <link>https://github.com/Root0ne/gguf-radar</link>
       <description>模型 / 推理加速 · Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</description>
       <pubDate>Fri, 27 Nov 2026 16:43:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] xuliang2024/video-watermark-remover</title>
-      <link>https://github.com/xuliang2024/video-watermark-remover</link>
-      <description>前沿开源 · 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover &amp; Hardcoded Subtitle Remover: remove watermark from video, erase logos &amp; embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance &amp; YouTube. Open-source self-hosted studio: 31-language video translation &amp; dubbing.</description>
-      <pubDate>Tue, 24 Nov 2026 22:48:47 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] mocasus/unprompted</title>
@@ -84,16 +84,16 @@
       <pubDate>Fri, 27 Nov 2026 22:17:06 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] NebuSec/ArtexPot</title>
-      <link>https://github.com/NebuSec/ArtexPot</link>
-      <description>Agent / 自动化 · Honeypots that hack the hacking agent back</description>
-      <pubDate>Mon, 30 Nov 2026 23:33:35 GMT</pubDate>
+      <title>[GitHub] Belluxx/sharp-search</title>
+      <link>https://github.com/Belluxx/sharp-search</link>
+      <description>MCP / 协议生态 · Search MCP that passes bot checks. No browser, no API keys.</description>
+      <pubDate>Wed, 25 Nov 2026 18:10:26 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</title>
-      <link>https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</link>
-      <description>Agent / 自动化 / 模型 / 推理加速 · Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.</description>
-      <pubDate>Tue, 24 Nov 2026 02:39:01 GMT</pubDate>
+      <title>[GitHub] lumtekvn/lumreels</title>
+      <link>https://github.com/lumtekvn/lumreels</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.</description>
+      <pubDate>Fri, 27 Nov 2026 17:34:40 GMT</pubDate>
     </item>
   </channel>
 </rss>
