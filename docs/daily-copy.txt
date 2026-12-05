@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-04）
+🔥 海外 AI 一手信息差日报（2026-12-05）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】wrong-nebula/forma（⭐ 6557）
+1. 【Agent / 自动化】wrong-nebula/forma（⭐ 7997）
    A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP se
    https://github.com/wrong-nebula/forma
 
-2. 【模型 / 推理加速】alesha-pro/llm.asm（⭐ 5683）
-   Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Brai
-   https://github.com/alesha-pro/llm.asm
-
-3. 【Agent / 自动化】nexu-io/opengame（⭐ 5373）
-   The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, 
-   https://github.com/nexu-io/opengame
-
-4. 【MCP / 协议生态】gary23w/f-ck_data_brokers（⭐ 4459）
+2. 【MCP / 协议生态】gary23w/f-ck_data_brokers（⭐ 4586）
    f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data bro
    https://github.com/gary23w/f-ck_data_brokers
 
-5. 【MCP / 协议生态】sol1560/Captae（⭐ 1864）
+3. 【MCP / 协议生态】sol1560/Captae（⭐ 1962）
    Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server fo
    https://github.com/sol1560/Captae
+
+4. 【前沿开源】paipiange/uncensored-nsfw-ai-zh（⭐ 1224）
+   无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+   https://github.com/paipiange/uncensored-nsfw-ai-zh
+
+5. 【Agent / 自动化】sherwinvishesh/clara（⭐ 888）
+   Project management for software teams that work with coding agents. The board is Markdown in your repo; people
+   https://github.com/sherwinvishesh/clara
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/

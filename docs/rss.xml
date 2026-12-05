@@ -4,24 +4,12 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Fri, 04 Dec 2026 11:37:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:37:09 GMT</lastBuildDate>
     <item>
       <title>[GitHub] wrong-nebula/forma</title>
       <link>https://github.com/wrong-nebula/forma</link>
       <description>Agent / 自动化 / MCP / 协议生态 · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</description>
       <pubDate>Wed, 02 Dec 2026 18:09:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] alesha-pro/llm.asm</title>
-      <link>https://github.com/alesha-pro/llm.asm</link>
-      <description>模型 / 推理加速 · Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.</description>
-      <pubDate>Wed, 25 Nov 2026 07:28:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] nexu-io/opengame</title>
-      <link>https://github.com/nexu-io/opengame</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more).</description>
-      <pubDate>Wed, 25 Nov 2026 10:35:45 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] gary23w/f-ck_data_brokers</title>
@@ -42,12 +30,6 @@
       <pubDate>Tue, 01 Dec 2026 11:45:03 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] Moh4696/inkworks-skill</title>
-      <link>https://github.com/Moh4696/inkworks-skill</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.</description>
-      <pubDate>Wed, 25 Nov 2026 09:26:33 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] sherwinvishesh/clara</title>
       <link>https://github.com/sherwinvishesh/clara</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.</description>
@@ -64,6 +46,18 @@
       <link>https://github.com/NebuSec/ArtexPot</link>
       <description>Agent / 自动化 · Honeypots that hack the hacking agent back</description>
       <pubDate>Mon, 30 Nov 2026 23:33:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] sarvarbekabdupattoyev/dictator-win</title>
+      <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
+      <description>Agent / 自动化 · Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.</description>
+      <pubDate>Thu, 03 Dec 2026 11:33:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] seeARMS/keystone</title>
+      <link>https://github.com/seeARMS/keystone</link>
+      <description>模型 / 推理加速 · A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.</description>
+      <pubDate>Tue, 01 Dec 2026 19:40:17 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] Root0ne/gguf-radar</title>
@@ -84,16 +78,22 @@
       <pubDate>Fri, 27 Nov 2026 22:17:06 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] Belluxx/sharp-search</title>
-      <link>https://github.com/Belluxx/sharp-search</link>
-      <description>MCP / 协议生态 · Search MCP that passes bot checks. No browser, no API keys.</description>
-      <pubDate>Wed, 25 Nov 2026 18:10:26 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] lumtekvn/lumreels</title>
       <link>https://github.com/lumtekvn/lumreels</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.</description>
       <pubDate>Fri, 27 Nov 2026 17:34:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] JamesDimachkie/make-the-film</title>
+      <link>https://github.com/JamesDimachkie/make-the-film</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief</description>
+      <pubDate>Sun, 29 Nov 2026 06:56:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] xuliang2024/wechat-notify-agent</title>
+      <link>https://github.com/xuliang2024/wechat-notify-agent</link>
+      <description>Agent / 自动化 / AI 编程工具 · 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification &amp; push gateway</description>
+      <pubDate>Mon, 30 Nov 2026 09:07:21 GMT</pubDate>
     </item>
   </channel>
 </rss>
