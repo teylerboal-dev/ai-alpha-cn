@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-05）
+🔥 海外 AI 一手信息差日报（2026-12-06）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】wrong-nebula/forma（⭐ 7997）
+1. 【Agent / 自动化】wrong-nebula/forma（⭐ 10030）
    A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP se
    https://github.com/wrong-nebula/forma
 
-2. 【MCP / 协议生态】gary23w/f-ck_data_brokers（⭐ 4586）
-   f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data bro
-   https://github.com/gary23w/f-ck_data_brokers
+2. 【MCP / 协议生态】openai/mcpfs（⭐ 1848）
+   MCP Filesystem Tools
+   https://github.com/openai/mcpfs
 
-3. 【MCP / 协议生态】sol1560/Captae（⭐ 1962）
-   Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server fo
-   https://github.com/sol1560/Captae
-
-4. 【前沿开源】paipiange/uncensored-nsfw-ai-zh（⭐ 1224）
+3. 【前沿开源】paipiange/uncensored-nsfw-ai-zh（⭐ 1264）
    无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
    https://github.com/paipiange/uncensored-nsfw-ai-zh
 
-5. 【Agent / 自动化】sherwinvishesh/clara（⭐ 888）
-   Project management for software teams that work with coding agents. The board is Markdown in your repo; people
-   https://github.com/sherwinvishesh/clara
+4. 【模型 / 推理加速】rinbayconra1977/mit-institute-free-ai-api（⭐ 1128）
+   Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via on
+   https://github.com/rinbayconra1977/mit-institute-free-ai-api
+
+5. 【Agent / 自动化】okimesem1983/blender-ai-mcp-addon（⭐ 1110）
+   AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/G
+   https://github.com/okimesem1983/blender-ai-mcp-addon
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/

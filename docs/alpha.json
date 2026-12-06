@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:37:09.137Z",
+  "generatedAt": "2026-12-06T04:10:06.654Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
       "language": "Rust",
-      "stars": 7997,
+      "stars": 10030,
       "points": 0,
-      "comments": 95,
+      "comments": 141,
       "publishedAt": "2026-12-02T18:09:07Z",
       "tags": [
         "Agent / 自动化",
@@ -24,32 +24,16 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1473500322",
+      "id": "gh-1479971891",
       "source": "GitHub",
-      "title": "gary23w/f-ck_data_brokers",
-      "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "language": "Python",
-      "stars": 4586,
+      "title": "openai/mcpfs",
+      "summary": "MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "language": "Rust",
+      "stars": 1848,
       "points": 0,
       "comments": 24,
-      "publishedAt": "2026-11-26T17:53:07Z",
-      "tags": [
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1473475459",
-      "source": "GitHub",
-      "title": "sol1560/Captae",
-      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "url": "https://github.com/sol1560/Captae",
-      "language": "Rust",
-      "stars": 1962,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-11-26T17:28:47Z",
+      "publishedAt": "2026-12-01T22:52:12Z",
       "tags": [
         "MCP / 协议生态"
       ],
@@ -62,7 +46,7 @@
       "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "language": "HTML",
-      "stars": 1224,
+      "stars": 1264,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-01T11:45:03Z",
@@ -72,19 +56,67 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1473781940",
+      "id": "gh-1483645702",
       "source": "GitHub",
-      "title": "sherwinvishesh/clara",
-      "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "url": "https://github.com/sherwinvishesh/clara",
-      "language": "TypeScript",
-      "stars": 888,
+      "title": "rinbayconra1977/mit-institute-free-ai-api",
+      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "language": "Multi",
+      "stars": 1128,
       "points": 0,
-      "comments": 2,
-      "publishedAt": "2026-11-26T23:46:06Z",
+      "comments": 28,
+      "publishedAt": "2026-12-04T15:01:52Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1483664307",
+      "source": "GitHub",
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "language": "Multi",
+      "stars": 1110,
+      "points": 0,
+      "comments": 26,
+      "publishedAt": "2026-12-04T15:18:15Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1479797392",
+      "source": "GitHub",
+      "title": "seeARMS/keystone",
+      "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "url": "https://github.com/seeARMS/keystone",
+      "language": "Python",
+      "stars": 1109,
+      "points": 0,
+      "comments": 42,
+      "publishedAt": "2026-12-01T19:40:17Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1478572029",
+      "source": "GitHub",
+      "title": "NebuSec/ArtexPot",
+      "summary": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "language": "Python",
+      "stars": 898,
+      "points": 0,
+      "comments": 4,
+      "publishedAt": "2026-11-30T23:33:35Z",
+      "tags": [
+        "Agent / 自动化"
       ],
       "alphaScore": 97
     },
@@ -95,7 +127,7 @@
       "summary": "Truss is a programming language designed for agent-written software",
       "url": "https://github.com/finiteloop/truss",
       "language": "Rust",
-      "stars": 827,
+      "stars": 845,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-11-30T05:06:40Z",
@@ -105,50 +137,18 @@
       "alphaScore": 96
     },
     {
-      "id": "gh-1478572029",
-      "source": "GitHub",
-      "title": "NebuSec/ArtexPot",
-      "summary": "Honeypots that hack the hacking agent back",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "language": "Python",
-      "stars": 790,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-11-30T23:33:35Z",
-      "tags": [
-        "Agent / 自动化"
-      ],
-      "alphaScore": 95
-    },
-    {
       "id": "gh-1482049523",
       "source": "GitHub",
       "title": "sarvarbekabdupattoyev/dictator-win",
       "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
       "language": "Python",
-      "stars": 752,
+      "stars": 759,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-03T11:33:09Z",
       "tags": [
         "Agent / 自动化"
-      ],
-      "alphaScore": 95
-    },
-    {
-      "id": "gh-1479797392",
-      "source": "GitHub",
-      "title": "seeARMS/keystone",
-      "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "url": "https://github.com/seeARMS/keystone",
-      "language": "Python",
-      "stars": 745,
-      "points": 0,
-      "comments": 32,
-      "publishedAt": "2026-12-01T19:40:17Z",
-      "tags": [
-        "模型 / 推理加速"
       ],
       "alphaScore": 95
     },
@@ -159,23 +159,23 @@
       "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
       "url": "https://github.com/Root0ne/gguf-radar",
       "language": "Python",
-      "stars": 685,
+      "stars": 712,
       "points": 0,
       "comments": 1,
       "publishedAt": "2026-11-27T16:43:35Z",
       "tags": [
         "模型 / 推理加速"
       ],
-      "alphaScore": 93
+      "alphaScore": 94
     },
     {
       "id": "gh-1476749632",
       "source": "GitHub",
       "title": "mocasus/unprompted",
-      "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
       "url": "https://github.com/mocasus/unprompted",
       "language": "JavaScript",
-      "stars": 654,
+      "stars": 688,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-11-29T15:09:21Z",
@@ -183,7 +183,7 @@
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 93
+      "alphaScore": 94
     },
     {
       "id": "gh-1474956978",
@@ -192,7 +192,7 @@
       "summary": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
       "url": "https://github.com/firecrawl/yoji",
       "language": "TypeScript",
-      "stars": 611,
+      "stars": 616,
       "points": 0,
       "comments": 1,
       "publishedAt": "2026-11-27T22:17:06Z",
@@ -202,21 +202,20 @@
       "alphaScore": 92
     },
     {
-      "id": "gh-1474728969",
+      "id": "gh-1483184272",
       "source": "GitHub",
-      "title": "lumtekvn/lumreels",
-      "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "url": "https://github.com/lumtekvn/lumreels",
-      "language": "JavaScript",
-      "stars": 528,
+      "title": "DimitriFourny/vibeOS",
+      "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "language": "Rust",
+      "stars": 615,
       "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-11-27T17:34:40Z",
+      "comments": 2,
+      "publishedAt": "2026-12-04T07:40:42Z",
       "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
+        "模型 / 推理加速"
       ],
-      "alphaScore": 90
+      "alphaScore": 92
     },
     {
       "id": "gh-1476346416",
@@ -225,7 +224,7 @@
       "summary": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
       "url": "https://github.com/JamesDimachkie/make-the-film",
       "language": "Multi",
-      "stars": 515,
+      "stars": 588,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-11-29T06:56:33Z",
@@ -233,24 +232,24 @@
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 90
+      "alphaScore": 91
     },
     {
-      "id": "gh-1477611577",
+      "id": "gh-1474728969",
       "source": "GitHub",
-      "title": "xuliang2024/wechat-notify-agent",
-      "summary": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-      "url": "https://github.com/xuliang2024/wechat-notify-agent",
-      "language": "Python",
-      "stars": 454,
+      "title": "lumtekvn/lumreels",
+      "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "language": "JavaScript",
+      "stars": 551,
       "points": 0,
-      "comments": 0,
-      "publishedAt": "2026-11-30T09:07:21Z",
+      "comments": 1,
+      "publishedAt": "2026-11-27T17:34:40Z",
       "tags": [
         "Agent / 自动化",
-        "AI 编程工具"
+        "MCP / 协议生态"
       ],
-      "alphaScore": 88
+      "alphaScore": 90
     }
   ]
 }
