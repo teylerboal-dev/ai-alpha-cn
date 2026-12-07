@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:10:06.654Z",
+  "generatedAt": "2026-12-07T04:25:53.760Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
       "language": "Rust",
-      "stars": 10030,
+      "stars": 11496,
       "points": 0,
-      "comments": 141,
+      "comments": 138,
       "publishedAt": "2026-12-02T18:09:07Z",
       "tags": [
         "Agent / 自动化",
@@ -30,11 +30,45 @@
       "summary": "MCP Filesystem Tools",
       "url": "https://github.com/openai/mcpfs",
       "language": "Rust",
-      "stars": 1848,
+      "stars": 2630,
       "points": 0,
-      "comments": 24,
+      "comments": 36,
       "publishedAt": "2026-12-01T22:52:12Z",
       "tags": [
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1477558518",
+      "source": "GitHub",
+      "title": "ibelick/skills",
+      "summary": "Making things with agents.",
+      "url": "https://github.com/ibelick/skills",
+      "language": "Markdown",
+      "stars": 1913,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-11-30T08:15:42Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1483664307",
+      "source": "GitHub",
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "language": "Multi",
+      "stars": 1579,
+      "points": 0,
+      "comments": 39,
+      "publishedAt": "2026-12-04T15:18:15Z",
+      "tags": [
+        "Agent / 自动化",
         "MCP / 协议生态"
       ],
       "alphaScore": 100
@@ -46,45 +80,12 @@
       "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "language": "HTML",
-      "stars": 1264,
+      "stars": 1295,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-01T11:45:03Z",
       "tags": [
         "前沿开源"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1483645702",
-      "source": "GitHub",
-      "title": "rinbayconra1977/mit-institute-free-ai-api",
-      "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "language": "Multi",
-      "stars": 1128,
-      "points": 0,
-      "comments": 28,
-      "publishedAt": "2026-12-04T15:01:52Z",
-      "tags": [
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1483664307",
-      "source": "GitHub",
-      "title": "okimesem1983/blender-ai-mcp-addon",
-      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "language": "Multi",
-      "stars": 1110,
-      "points": 0,
-      "comments": 26,
-      "publishedAt": "2026-12-04T15:18:15Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -95,9 +96,9 @@
       "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
       "url": "https://github.com/seeARMS/keystone",
       "language": "Python",
-      "stars": 1109,
+      "stars": 1215,
       "points": 0,
-      "comments": 42,
+      "comments": 41,
       "publishedAt": "2026-12-01T19:40:17Z",
       "tags": [
         "模型 / 推理加速"
@@ -111,14 +112,48 @@
       "summary": "Honeypots that hack the hacking agent back",
       "url": "https://github.com/NebuSec/ArtexPot",
       "language": "Python",
-      "stars": 898,
+      "stars": 1084,
       "points": 0,
       "comments": 4,
       "publishedAt": "2026-11-30T23:33:35Z",
       "tags": [
         "Agent / 自动化"
       ],
-      "alphaScore": 97
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1482853152",
+      "source": "GitHub",
+      "title": "xikhar/pixelcore",
+      "summary": "An Agent Skill for making pixel art games and animations",
+      "url": "https://github.com/xikhar/pixelcore",
+      "language": "JavaScript",
+      "stars": 983,
+      "points": 0,
+      "comments": 2,
+      "publishedAt": "2026-12-04T00:52:37Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 98
+    },
+    {
+      "id": "gh-1485412935",
+      "source": "GitHub",
+      "title": "HKUDS/Game-Anything",
+      "summary": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "language": "JavaScript",
+      "stars": 981,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-06T05:12:35Z",
+      "tags": [
+        "Agent / 自动化",
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 98
     },
     {
       "id": "gh-1477388943",
@@ -127,14 +162,30 @@
       "summary": "Truss is a programming language designed for agent-written software",
       "url": "https://github.com/finiteloop/truss",
       "language": "Rust",
-      "stars": 845,
+      "stars": 859,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-11-30T05:06:40Z",
       "tags": [
         "Agent / 自动化"
       ],
-      "alphaScore": 96
+      "alphaScore": 97
+    },
+    {
+      "id": "gh-1483184272",
+      "source": "GitHub",
+      "title": "DimitriFourny/vibeOS",
+      "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "language": "Rust",
+      "stars": 782,
+      "points": 0,
+      "comments": 2,
+      "publishedAt": "2026-12-04T07:40:42Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 95
     },
     {
       "id": "gh-1482049523",
@@ -143,7 +194,7 @@
       "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
       "language": "Python",
-      "stars": 759,
+      "stars": 757,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-03T11:33:09Z",
@@ -153,29 +204,13 @@
       "alphaScore": 95
     },
     {
-      "id": "gh-1474678664",
-      "source": "GitHub",
-      "title": "Root0ne/gguf-radar",
-      "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "url": "https://github.com/Root0ne/gguf-radar",
-      "language": "Python",
-      "stars": 712,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-11-27T16:43:35Z",
-      "tags": [
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 94
-    },
-    {
       "id": "gh-1476749632",
       "source": "GitHub",
       "title": "mocasus/unprompted",
       "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
       "url": "https://github.com/mocasus/unprompted",
       "language": "JavaScript",
-      "stars": 688,
+      "stars": 701,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-11-29T15:09:21Z",
@@ -186,45 +221,13 @@
       "alphaScore": 94
     },
     {
-      "id": "gh-1474956978",
-      "source": "GitHub",
-      "title": "firecrawl/yoji",
-      "summary": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
-      "url": "https://github.com/firecrawl/yoji",
-      "language": "TypeScript",
-      "stars": 616,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-11-27T22:17:06Z",
-      "tags": [
-        "Agent / 自动化"
-      ],
-      "alphaScore": 92
-    },
-    {
-      "id": "gh-1483184272",
-      "source": "GitHub",
-      "title": "DimitriFourny/vibeOS",
-      "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "url": "https://github.com/DimitriFourny/vibeOS",
-      "language": "Rust",
-      "stars": 615,
-      "points": 0,
-      "comments": 2,
-      "publishedAt": "2026-12-04T07:40:42Z",
-      "tags": [
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 92
-    },
-    {
       "id": "gh-1476346416",
       "source": "GitHub",
       "title": "JamesDimachkie/make-the-film",
       "summary": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
       "url": "https://github.com/JamesDimachkie/make-the-film",
       "language": "Multi",
-      "stars": 588,
+      "stars": 664,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-11-29T06:56:33Z",
@@ -232,24 +235,23 @@
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 91
+      "alphaScore": 93
     },
     {
-      "id": "gh-1474728969",
+      "id": "gh-1479105237",
       "source": "GitHub",
-      "title": "lumtekvn/lumreels",
-      "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "url": "https://github.com/lumtekvn/lumreels",
-      "language": "JavaScript",
-      "stars": 551,
+      "title": "l0K1ngg/how-to-train-your-gpt-zh",
+      "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "language": "Jupyter Notebook",
+      "stars": 496,
       "points": 0,
       "comments": 1,
-      "publishedAt": "2026-11-27T17:34:40Z",
+      "publishedAt": "2026-12-01T09:45:30Z",
       "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
+        "模型 / 推理加速"
       ],
-      "alphaScore": 90
+      "alphaScore": 89
     }
   ]
 }

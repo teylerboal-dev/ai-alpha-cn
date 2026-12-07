@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Sun, 06 Dec 2026 04:10:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:25:53 GMT</lastBuildDate>
     <item>
       <title>[GitHub] wrong-nebula/forma</title>
       <link>https://github.com/wrong-nebula/forma</link>
@@ -18,22 +18,22 @@
       <pubDate>Tue, 01 Dec 2026 22:52:12 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] paipiange/uncensored-nsfw-ai-zh</title>
-      <link>https://github.com/paipiange/uncensored-nsfw-ai-zh</link>
-      <description>前沿开源 · 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）</description>
-      <pubDate>Tue, 01 Dec 2026 11:45:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] rinbayconra1977/mit-institute-free-ai-api</title>
-      <link>https://github.com/rinbayconra1977/mit-institute-free-ai-api</link>
-      <description>模型 / 推理加速 · Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.</description>
-      <pubDate>Fri, 04 Dec 2026 15:01:52 GMT</pubDate>
+      <title>[GitHub] ibelick/skills</title>
+      <link>https://github.com/ibelick/skills</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Making things with agents.</description>
+      <pubDate>Mon, 30 Nov 2026 08:15:42 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] okimesem1983/blender-ai-mcp-addon</title>
       <link>https://github.com/okimesem1983/blender-ai-mcp-addon</link>
       <description>Agent / 自动化 / MCP / 协议生态 · AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.</description>
       <pubDate>Fri, 04 Dec 2026 15:18:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] paipiange/uncensored-nsfw-ai-zh</title>
+      <link>https://github.com/paipiange/uncensored-nsfw-ai-zh</link>
+      <description>前沿开源 · 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）</description>
+      <pubDate>Tue, 01 Dec 2026 11:45:03 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] seeARMS/keystone</title>
@@ -48,34 +48,22 @@
       <pubDate>Mon, 30 Nov 2026 23:33:35 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] xikhar/pixelcore</title>
+      <link>https://github.com/xikhar/pixelcore</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · An Agent Skill for making pixel art games and animations</description>
+      <pubDate>Fri, 04 Dec 2026 00:52:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] HKUDS/Game-Anything</title>
+      <link>https://github.com/HKUDS/Game-Anything</link>
+      <description>Agent / 自动化 / 模型 / 推理加速 · Game-Anything: Play Games. Learn Anything</description>
+      <pubDate>Sun, 06 Dec 2026 05:12:35 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] finiteloop/truss</title>
       <link>https://github.com/finiteloop/truss</link>
       <description>Agent / 自动化 · Truss is a programming language designed for agent-written software</description>
       <pubDate>Mon, 30 Nov 2026 05:06:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] sarvarbekabdupattoyev/dictator-win</title>
-      <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
-      <description>Agent / 自动化 · Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.</description>
-      <pubDate>Thu, 03 Dec 2026 11:33:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] Root0ne/gguf-radar</title>
-      <link>https://github.com/Root0ne/gguf-radar</link>
-      <description>模型 / 推理加速 · Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</description>
-      <pubDate>Fri, 27 Nov 2026 16:43:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] mocasus/unprompted</title>
-      <link>https://github.com/mocasus/unprompted</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Art-directed web design engine &amp; anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 &amp; shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.</description>
-      <pubDate>Sun, 29 Nov 2026 15:09:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] firecrawl/yoji</title>
-      <link>https://github.com/firecrawl/yoji</link>
-      <description>Agent / 自动化 · yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.</description>
-      <pubDate>Fri, 27 Nov 2026 22:17:06 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] DimitriFourny/vibeOS</title>
@@ -84,16 +72,28 @@
       <pubDate>Fri, 04 Dec 2026 07:40:42 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] sarvarbekabdupattoyev/dictator-win</title>
+      <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
+      <description>Agent / 自动化 · Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.</description>
+      <pubDate>Thu, 03 Dec 2026 11:33:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] mocasus/unprompted</title>
+      <link>https://github.com/mocasus/unprompted</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Art-directed web design engine &amp; anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 &amp; shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.</description>
+      <pubDate>Sun, 29 Nov 2026 15:09:21 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] JamesDimachkie/make-the-film</title>
       <link>https://github.com/JamesDimachkie/make-the-film</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief</description>
       <pubDate>Sun, 29 Nov 2026 06:56:33 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] lumtekvn/lumreels</title>
-      <link>https://github.com/lumtekvn/lumreels</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.</description>
-      <pubDate>Fri, 27 Nov 2026 17:34:40 GMT</pubDate>
+      <title>[GitHub] l0K1ngg/how-to-train-your-gpt-zh</title>
+      <link>https://github.com/l0K1ngg/how-to-train-your-gpt-zh</link>
+      <description>模型 / 推理加速 · How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释</description>
+      <pubDate>Tue, 01 Dec 2026 09:45:30 GMT</pubDate>
     </item>
   </channel>
 </rss>
