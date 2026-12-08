@@ -4,10 +4,10 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Mon, 07 Dec 2026 04:25:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:26:54 GMT</lastBuildDate>
     <item>
-      <title>[GitHub] wrong-nebula/forma</title>
-      <link>https://github.com/wrong-nebula/forma</link>
+      <title>[GitHub] wrong-nebula/sculta</title>
+      <link>https://github.com/wrong-nebula/sculta</link>
       <description>Agent / 自动化 / MCP / 协议生态 · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</description>
       <pubDate>Wed, 02 Dec 2026 18:09:07 GMT</pubDate>
     </item>
@@ -18,16 +18,22 @@
       <pubDate>Tue, 01 Dec 2026 22:52:12 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] HKUDS/Game-Anything</title>
+      <link>https://github.com/HKUDS/Game-Anything</link>
+      <description>Agent / 自动化 / 模型 / 推理加速 · Game-Anything: Play Games. Learn Anything</description>
+      <pubDate>Sun, 06 Dec 2026 05:12:35 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] ibelick/skills</title>
       <link>https://github.com/ibelick/skills</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Making things with agents.</description>
       <pubDate>Mon, 30 Nov 2026 08:15:42 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] okimesem1983/blender-ai-mcp-addon</title>
-      <link>https://github.com/okimesem1983/blender-ai-mcp-addon</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.</description>
-      <pubDate>Fri, 04 Dec 2026 15:18:15 GMT</pubDate>
+      <title>[GitHub] xikhar/pixelcore</title>
+      <link>https://github.com/xikhar/pixelcore</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · An Agent Skill for making pixel art games and animations</description>
+      <pubDate>Fri, 04 Dec 2026 00:52:37 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] paipiange/uncensored-nsfw-ai-zh</title>
@@ -38,7 +44,7 @@
     <item>
       <title>[GitHub] seeARMS/keystone</title>
       <link>https://github.com/seeARMS/keystone</link>
-      <description>模型 / 推理加速 · A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.</description>
+      <description>模型 / 推理加速 · A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.</description>
       <pubDate>Tue, 01 Dec 2026 19:40:17 GMT</pubDate>
     </item>
     <item>
@@ -48,16 +54,10 @@
       <pubDate>Mon, 30 Nov 2026 23:33:35 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] xikhar/pixelcore</title>
-      <link>https://github.com/xikhar/pixelcore</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · An Agent Skill for making pixel art games and animations</description>
-      <pubDate>Fri, 04 Dec 2026 00:52:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] HKUDS/Game-Anything</title>
-      <link>https://github.com/HKUDS/Game-Anything</link>
-      <description>Agent / 自动化 / 模型 / 推理加速 · Game-Anything: Play Games. Learn Anything</description>
-      <pubDate>Sun, 06 Dec 2026 05:12:35 GMT</pubDate>
+      <title>[GitHub] DimitriFourny/vibeOS</title>
+      <link>https://github.com/DimitriFourny/vibeOS</link>
+      <description>模型 / 推理加速 · From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</description>
+      <pubDate>Fri, 04 Dec 2026 07:40:42 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] finiteloop/truss</title>
@@ -66,15 +66,15 @@
       <pubDate>Mon, 30 Nov 2026 05:06:40 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] DimitriFourny/vibeOS</title>
-      <link>https://github.com/DimitriFourny/vibeOS</link>
-      <description>模型 / 推理加速 · From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</description>
-      <pubDate>Fri, 04 Dec 2026 07:40:42 GMT</pubDate>
+      <title>[GitHub] EL4CTEO/rust-blender-mcp</title>
+      <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Blender MCP, in Rust. 20x faster tool calls.</description>
+      <pubDate>Thu, 03 Dec 2026 19:33:16 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] sarvarbekabdupattoyev/dictator-win</title>
       <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
-      <description>Agent / 自动化 · Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.</description>
+      <description>Agent / 自动化 / MCP / 协议生态 · Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.</description>
       <pubDate>Thu, 03 Dec 2026 11:33:09 GMT</pubDate>
     </item>
     <item>
@@ -90,10 +90,10 @@
       <pubDate>Sun, 29 Nov 2026 06:56:33 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] l0K1ngg/how-to-train-your-gpt-zh</title>
-      <link>https://github.com/l0K1ngg/how-to-train-your-gpt-zh</link>
-      <description>模型 / 推理加速 · How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释</description>
-      <pubDate>Tue, 01 Dec 2026 09:45:30 GMT</pubDate>
+      <title>[GitHub] sai2fast/zword</title>
+      <link>https://github.com/sai2fast/zword</link>
+      <description>Agent / 自动化 · The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</description>
+      <pubDate>Mon, 07 Dec 2026 06:58:03 GMT</pubDate>
     </item>
   </channel>
 </rss>

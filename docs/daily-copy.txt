@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-07）
+🔥 海外 AI 一手信息差日报（2026-12-08）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】wrong-nebula/forma（⭐ 11496）
+1. 【Agent / 自动化】wrong-nebula/sculta（⭐ 13221）
    A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP se
-   https://github.com/wrong-nebula/forma
+   https://github.com/wrong-nebula/sculta
 
-2. 【MCP / 协议生态】openai/mcpfs（⭐ 2630）
+2. 【MCP / 协议生态】openai/mcpfs（⭐ 3071）
    MCP Filesystem Tools
    https://github.com/openai/mcpfs
 
-3. 【Agent / 自动化】ibelick/skills（⭐ 1913）
+3. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 3000）
+   Game-Anything: Play Games. Learn Anything
+   https://github.com/HKUDS/Game-Anything
+
+4. 【Agent / 自动化】ibelick/skills（⭐ 2635）
    Making things with agents.
    https://github.com/ibelick/skills
 
-4. 【Agent / 自动化】okimesem1983/blender-ai-mcp-addon（⭐ 1579）
-   AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/G
-   https://github.com/okimesem1983/blender-ai-mcp-addon
-
-5. 【前沿开源】paipiange/uncensored-nsfw-ai-zh（⭐ 1295）
-   无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
-   https://github.com/paipiange/uncensored-nsfw-ai-zh
+5. 【Agent / 自动化】xikhar/pixelcore（⭐ 1659）
+   An Agent Skill for making pixel art games and animations
+   https://github.com/xikhar/pixelcore
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
