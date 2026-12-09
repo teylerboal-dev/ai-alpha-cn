@@ -4,24 +4,24 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Tue, 08 Dec 2026 08:26:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:49:08 GMT</lastBuildDate>
     <item>
       <title>[GitHub] wrong-nebula/sculta</title>
       <link>https://github.com/wrong-nebula/sculta</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</description>
+      <description>Agent / 自动化 / MCP / 协议生态 · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</description>
       <pubDate>Wed, 02 Dec 2026 18:09:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] openai/mcpfs</title>
-      <link>https://github.com/openai/mcpfs</link>
-      <description>MCP / 协议生态 · MCP Filesystem Tools</description>
-      <pubDate>Tue, 01 Dec 2026 22:52:12 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] HKUDS/Game-Anything</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
       <description>Agent / 自动化 / 模型 / 推理加速 · Game-Anything: Play Games. Learn Anything</description>
       <pubDate>Sun, 06 Dec 2026 05:12:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] openai/mcpfs</title>
+      <link>https://github.com/openai/mcpfs</link>
+      <description>MCP / 协议生态 · MCP Filesystem Tools</description>
+      <pubDate>Tue, 01 Dec 2026 22:52:12 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] ibelick/skills</title>
@@ -34,6 +34,12 @@
       <link>https://github.com/xikhar/pixelcore</link>
       <description>Agent / 自动化 / MCP / 协议生态 · An Agent Skill for making pixel art games and animations</description>
       <pubDate>Fri, 04 Dec 2026 00:52:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] sai2fast/zword</title>
+      <link>https://github.com/sai2fast/zword</link>
+      <description>Agent / 自动化 · The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</description>
+      <pubDate>Mon, 07 Dec 2026 06:58:03 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] paipiange/uncensored-nsfw-ai-zh</title>
@@ -54,6 +60,18 @@
       <pubDate>Mon, 30 Nov 2026 23:33:35 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] EL4CTEO/rust-blender-mcp</title>
+      <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Blender MCP, in Rust. 20x faster tool calls.</description>
+      <pubDate>Thu, 03 Dec 2026 19:33:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] QwinkleTee/fastsh</title>
+      <link>https://github.com/QwinkleTee/fastsh</link>
+      <description>MCP / 协议生态 · Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</description>
+      <pubDate>Sun, 06 Dec 2026 10:15:16 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] DimitriFourny/vibeOS</title>
       <link>https://github.com/DimitriFourny/vibeOS</link>
       <description>模型 / 推理加速 · From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</description>
@@ -66,34 +84,16 @@
       <pubDate>Mon, 30 Nov 2026 05:06:40 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] EL4CTEO/rust-blender-mcp</title>
-      <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Blender MCP, in Rust. 20x faster tool calls.</description>
-      <pubDate>Thu, 03 Dec 2026 19:33:16 GMT</pubDate>
+      <title>[GitHub] liebridunin1973/meshmuse</title>
+      <link>https://github.com/liebridunin1973/meshmuse</link>
+      <description>MCP / 协议生态 / 模型 / 推理加速 · AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.</description>
+      <pubDate>Mon, 07 Dec 2026 01:16:07 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] sarvarbekabdupattoyev/dictator-win</title>
       <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.</description>
       <pubDate>Thu, 03 Dec 2026 11:33:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] mocasus/unprompted</title>
-      <link>https://github.com/mocasus/unprompted</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Art-directed web design engine &amp; anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 &amp; shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.</description>
-      <pubDate>Sun, 29 Nov 2026 15:09:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] JamesDimachkie/make-the-film</title>
-      <link>https://github.com/JamesDimachkie/make-the-film</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief</description>
-      <pubDate>Sun, 29 Nov 2026 06:56:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] sai2fast/zword</title>
-      <link>https://github.com/sai2fast/zword</link>
-      <description>Agent / 自动化 · The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</description>
-      <pubDate>Mon, 07 Dec 2026 06:58:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
