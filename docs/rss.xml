@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Wed, 09 Dec 2026 07:49:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:25:15 GMT</lastBuildDate>
     <item>
       <title>[GitHub] wrong-nebula/sculta</title>
       <link>https://github.com/wrong-nebula/sculta</link>
@@ -24,12 +24,6 @@
       <pubDate>Tue, 01 Dec 2026 22:52:12 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] ibelick/skills</title>
-      <link>https://github.com/ibelick/skills</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Making things with agents.</description>
-      <pubDate>Mon, 30 Nov 2026 08:15:42 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] xikhar/pixelcore</title>
       <link>https://github.com/xikhar/pixelcore</link>
       <description>Agent / 自动化 / MCP / 协议生态 · An Agent Skill for making pixel art games and animations</description>
@@ -40,6 +34,12 @@
       <link>https://github.com/sai2fast/zword</link>
       <description>Agent / 自动化 · The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</description>
       <pubDate>Mon, 07 Dec 2026 06:58:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] QwinkleTee/fastsh</title>
+      <link>https://github.com/QwinkleTee/fastsh</link>
+      <description>MCP / 协议生态 · Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</description>
+      <pubDate>Sun, 06 Dec 2026 10:15:16 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] paipiange/uncensored-nsfw-ai-zh</title>
@@ -54,10 +54,16 @@
       <pubDate>Tue, 01 Dec 2026 19:40:17 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] NebuSec/ArtexPot</title>
-      <link>https://github.com/NebuSec/ArtexPot</link>
-      <description>Agent / 自动化 · Honeypots that hack the hacking agent back</description>
-      <pubDate>Mon, 30 Nov 2026 23:33:35 GMT</pubDate>
+      <title>[GitHub] liebridunin1973/meshmuse</title>
+      <link>https://github.com/liebridunin1973/meshmuse</link>
+      <description>MCP / 协议生态 / 模型 / 推理加速 · AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.</description>
+      <pubDate>Mon, 07 Dec 2026 01:16:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] mrnote-ai/MRNote</title>
+      <link>https://github.com/mrnote-ai/MRNote</link>
+      <description>MCP / 协议生态 · There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).</description>
+      <pubDate>Wed, 02 Dec 2026 12:46:30 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] EL4CTEO/rust-blender-mcp</title>
@@ -66,10 +72,10 @@
       <pubDate>Thu, 03 Dec 2026 19:33:16 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] QwinkleTee/fastsh</title>
-      <link>https://github.com/QwinkleTee/fastsh</link>
-      <description>MCP / 协议生态 · Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</description>
-      <pubDate>Sun, 06 Dec 2026 10:15:16 GMT</pubDate>
+      <title>[GitHub] Misakago/langcore-live2d-studio</title>
+      <link>https://github.com/Misakago/langcore-live2d-studio</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)</description>
+      <pubDate>Wed, 09 Dec 2026 12:17:22 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] DimitriFourny/vibeOS</title>
@@ -78,22 +84,16 @@
       <pubDate>Fri, 04 Dec 2026 07:40:42 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] finiteloop/truss</title>
-      <link>https://github.com/finiteloop/truss</link>
-      <description>Agent / 自动化 · Truss is a programming language designed for agent-written software</description>
-      <pubDate>Mon, 30 Nov 2026 05:06:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] liebridunin1973/meshmuse</title>
-      <link>https://github.com/liebridunin1973/meshmuse</link>
-      <description>MCP / 协议生态 / 模型 / 推理加速 · AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.</description>
-      <pubDate>Mon, 07 Dec 2026 01:16:07 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] sarvarbekabdupattoyev/dictator-win</title>
       <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.</description>
       <pubDate>Thu, 03 Dec 2026 11:33:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] aporiafox/AI-Xue</title>
+      <link>https://github.com/aporiafox/AI-Xue</link>
+      <description>模型 / 推理加速 · Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes &amp; scripts MIT.</description>
+      <pubDate>Fri, 04 Dec 2026 04:57:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
