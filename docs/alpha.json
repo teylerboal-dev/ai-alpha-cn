@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:25:15.799Z",
+  "generatedAt": "2026-12-11T12:12:52.382Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 16597,
+      "stars": 17992,
       "points": 0,
-      "comments": 167,
+      "comments": 246,
       "publishedAt": "2026-12-02T18:09:07Z",
       "tags": [
         "Agent / 自动化",
@@ -30,9 +30,9 @@
       "summary": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 5531,
+      "stars": 6068,
       "points": 0,
-      "comments": 9,
+      "comments": 16,
       "publishedAt": "2026-12-06T05:12:35Z",
       "tags": [
         "Agent / 自动化",
@@ -41,18 +41,34 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1479971891",
+      "id": "gh-1491559010",
       "source": "GitHub",
-      "title": "openai/mcpfs",
-      "summary": "MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "language": "Rust",
-      "stars": 3624,
+      "title": "51bodila/all-uncensored-ai",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "language": "Python",
+      "stars": 3216,
       "points": 0,
-      "comments": 53,
-      "publishedAt": "2026-12-01T22:52:12Z",
+      "comments": 38,
+      "publishedAt": "2026-12-10T16:25:28Z",
       "tags": [
-        "MCP / 协议生态"
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1484743156",
+      "source": "GitHub",
+      "title": "Covex-Code/covex-neuron",
+      "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "language": "Python",
+      "stars": 3129,
+      "points": 0,
+      "comments": 4,
+      "publishedAt": "2026-12-05T14:06:06Z",
+      "tags": [
+        "模型 / 推理加速"
       ],
       "alphaScore": 100
     },
@@ -63,7 +79,7 @@
       "summary": "An Agent Skill for making pixel art games and animations",
       "url": "https://github.com/xikhar/pixelcore",
       "language": "JavaScript",
-      "stars": 2336,
+      "stars": 2494,
       "points": 0,
       "comments": 5,
       "publishedAt": "2026-12-04T00:52:37Z",
@@ -80,12 +96,29 @@
       "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "language": "Rust",
-      "stars": 1985,
+      "stars": 2395,
       "points": 0,
-      "comments": 14,
+      "comments": 19,
       "publishedAt": "2026-12-07T06:58:03Z",
       "tags": [
         "Agent / 自动化"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1489850156",
+      "source": "GitHub",
+      "title": "Misakago/langcore-live2d-studio",
+      "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "language": "TypeScript",
+      "stars": 2344,
+      "points": 0,
+      "comments": 38,
+      "publishedAt": "2026-12-09T12:17:22Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -96,44 +129,12 @@
       "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
       "url": "https://github.com/QwinkleTee/fastsh",
       "language": "Rust",
-      "stars": 1776,
+      "stars": 1947,
       "points": 0,
-      "comments": 0,
+      "comments": 33,
       "publishedAt": "2026-12-06T10:15:16Z",
       "tags": [
         "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1479234983",
-      "source": "GitHub",
-      "title": "paipiange/uncensored-nsfw-ai-zh",
-      "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "language": "HTML",
-      "stars": 1440,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-01T11:45:03Z",
-      "tags": [
-        "前沿开源"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1479797392",
-      "source": "GitHub",
-      "title": "seeARMS/keystone",
-      "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
-      "url": "https://github.com/seeARMS/keystone",
-      "language": "Python",
-      "stars": 1431,
-      "points": 0,
-      "comments": 41,
-      "publishedAt": "2026-12-01T19:40:17Z",
-      "tags": [
-        "模型 / 推理加速"
       ],
       "alphaScore": 100
     },
@@ -144,7 +145,7 @@
       "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "url": "https://github.com/liebridunin1973/meshmuse",
       "language": "Multi",
-      "stars": 1422,
+      "stars": 1432,
       "points": 0,
       "comments": 17,
       "publishedAt": "2026-12-07T01:16:07Z",
@@ -161,7 +162,7 @@
       "summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "language": "TypeScript",
-      "stars": 1210,
+      "stars": 1250,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-02T12:46:30Z",
@@ -177,27 +178,10 @@
       "summary": "Blender MCP, in Rust. 20x faster tool calls.",
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
       "language": "Rust",
-      "stars": 1185,
+      "stars": 1247,
       "points": 0,
-      "comments": 6,
+      "comments": 2,
       "publishedAt": "2026-12-03T19:33:16Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1489850156",
-      "source": "GitHub",
-      "title": "Misakago/langcore-live2d-studio",
-      "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "language": "TypeScript",
-      "stars": 1065,
-      "points": 0,
-      "comments": 8,
-      "publishedAt": "2026-12-09T12:17:22Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
@@ -211,14 +195,47 @@
       "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
       "url": "https://github.com/DimitriFourny/vibeOS",
       "language": "Rust",
-      "stars": 986,
+      "stars": 994,
       "points": 0,
       "comments": 7,
       "publishedAt": "2026-12-04T07:40:42Z",
       "tags": [
         "模型 / 推理加速"
       ],
+      "alphaScore": 99
+    },
+    {
+      "id": "gh-1483717271",
+      "source": "GitHub",
+      "title": "NVlabs/nanolize",
+      "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "url": "https://github.com/NVlabs/nanolize",
+      "language": "Python",
+      "stars": 933,
+      "points": 0,
+      "comments": 24,
+      "publishedAt": "2026-12-04T16:03:58Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
       "alphaScore": 98
+    },
+    {
+      "id": "gh-1491482026",
+      "source": "GitHub",
+      "title": "RitOnchain/awesome-free-ai-apis",
+      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "language": "Python",
+      "stars": 899,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-10T15:21:20Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 97
     },
     {
       "id": "gh-1482049523",
@@ -227,29 +244,13 @@
       "summary": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
       "language": "Python",
-      "stars": 821,
+      "stars": 826,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-03T11:33:09Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
-      ],
-      "alphaScore": 96
-    },
-    {
-      "id": "gh-1483042315",
-      "source": "GitHub",
-      "title": "aporiafox/AI-Xue",
-      "summary": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "language": "Typst",
-      "stars": 796,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-04T04:57:01Z",
-      "tags": [
-        "模型 / 推理加速"
       ],
       "alphaScore": 96
     }

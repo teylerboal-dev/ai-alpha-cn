@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-10）
+🔥 海外 AI 一手信息差日报（2026-12-11）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】wrong-nebula/sculta（⭐ 16597）
+1. 【Agent / 自动化】wrong-nebula/sculta（⭐ 17992）
    A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep mod
    https://github.com/wrong-nebula/sculta
 
-2. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 5531）
+2. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 6068）
    Game-Anything: Play Games. Learn Anything
    https://github.com/HKUDS/Game-Anything
 
-3. 【MCP / 协议生态】openai/mcpfs（⭐ 3624）
-   MCP Filesystem Tools
-   https://github.com/openai/mcpfs
+3. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 3216）
+   Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model,
+   https://github.com/51bodila/all-uncensored-ai
 
-4. 【Agent / 自动化】xikhar/pixelcore（⭐ 2336）
+4. 【模型 / 推理加速】Covex-Code/covex-neuron（⭐ 3129）
+   Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
+   https://github.com/Covex-Code/covex-neuron
+
+5. 【Agent / 自动化】xikhar/pixelcore（⭐ 2494）
    An Agent Skill for making pixel art games and animations
    https://github.com/xikhar/pixelcore
-
-5. 【Agent / 自动化】sai2fast/zword（⭐ 1985）
-   The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backe
-   https://github.com/sai2fast/zword
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
