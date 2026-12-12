@@ -4,13 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Fri, 11 Dec 2026 12:12:52 GMT</lastBuildDate>
-    <item>
-      <title>[GitHub] wrong-nebula/sculta</title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</description>
-      <pubDate>Wed, 02 Dec 2026 18:09:07 GMT</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 12:24:54 GMT</lastBuildDate>
     <item>
       <title>[GitHub] HKUDS/Game-Anything</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
@@ -30,6 +24,12 @@
       <pubDate>Sat, 05 Dec 2026 14:06:06 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] Misakago/langcore-live2d-studio</title>
+      <link>https://github.com/Misakago/langcore-live2d-studio</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)</description>
+      <pubDate>Wed, 09 Dec 2026 12:17:22 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] xikhar/pixelcore</title>
       <link>https://github.com/xikhar/pixelcore</link>
       <description>Agent / 自动化 / MCP / 协议生态 · An Agent Skill for making pixel art games and animations</description>
@@ -42,10 +42,10 @@
       <pubDate>Mon, 07 Dec 2026 06:58:03 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] Misakago/langcore-live2d-studio</title>
-      <link>https://github.com/Misakago/langcore-live2d-studio</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)</description>
-      <pubDate>Wed, 09 Dec 2026 12:17:22 GMT</pubDate>
+      <title>[GitHub] RitOnchain/awesome-free-ai-apis</title>
+      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
+      <description>模型 / 推理加速 · Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</description>
+      <pubDate>Thu, 10 Dec 2026 15:21:20 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] QwinkleTee/fastsh</title>
@@ -60,16 +60,16 @@
       <pubDate>Mon, 07 Dec 2026 01:16:07 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] mrnote-ai/MRNote</title>
-      <link>https://github.com/mrnote-ai/MRNote</link>
-      <description>MCP / 协议生态 · There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).</description>
-      <pubDate>Wed, 02 Dec 2026 12:46:30 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] EL4CTEO/rust-blender-mcp</title>
       <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Blender MCP, in Rust. 20x faster tool calls.</description>
       <pubDate>Thu, 03 Dec 2026 19:33:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] erkamyaman/sleepytoken</title>
+      <link>https://github.com/erkamyaman/sleepytoken</link>
+      <description>Agent / 自动化 / AI 编程工具 · Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</description>
+      <pubDate>Tue, 08 Dec 2026 11:07:44 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] DimitriFourny/vibeOS</title>
@@ -84,16 +84,16 @@
       <pubDate>Fri, 04 Dec 2026 16:03:58 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] RitOnchain/awesome-free-ai-apis</title>
-      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
-      <description>模型 / 推理加速 · Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</description>
-      <pubDate>Thu, 10 Dec 2026 15:21:20 GMT</pubDate>
+      <title>[GitHub] maobao-ai/banana3-25d-parallax</title>
+      <link>https://github.com/maobao-ai/banana3-25d-parallax</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</description>
+      <pubDate>Wed, 09 Dec 2026 16:31:18 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] sarvarbekabdupattoyev/dictator-win</title>
-      <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.</description>
-      <pubDate>Thu, 03 Dec 2026 11:33:09 GMT</pubDate>
+      <title>[GitHub] aporiafox/AI-Xue</title>
+      <link>https://github.com/aporiafox/AI-Xue</link>
+      <description>模型 / 推理加速 · Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes &amp; scripts MIT.</description>
+      <pubDate>Fri, 04 Dec 2026 04:57:01 GMT</pubDate>
     </item>
   </channel>
 </rss>

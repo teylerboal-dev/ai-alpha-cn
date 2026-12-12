@@ -1,24 +1,24 @@
-🔥 海外 AI 一手信息差日报（2026-12-11）
+🔥 海外 AI 一手信息差日报（2026-12-12）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】wrong-nebula/sculta（⭐ 17992）
-   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep mod
-   https://github.com/wrong-nebula/sculta
-
-2. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 6068）
+1. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 6368）
    Game-Anything: Play Games. Learn Anything
    https://github.com/HKUDS/Game-Anything
 
-3. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 3216）
+2. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 5460）
    Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model,
    https://github.com/51bodila/all-uncensored-ai
 
-4. 【模型 / 推理加速】Covex-Code/covex-neuron（⭐ 3129）
+3. 【模型 / 推理加速】Covex-Code/covex-neuron（⭐ 3474）
    Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
    https://github.com/Covex-Code/covex-neuron
 
-5. 【Agent / 自动化】xikhar/pixelcore（⭐ 2494）
+4. 【Agent / 自动化】Misakago/langcore-live2d-studio（⭐ 2802）
+   Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face t
+   https://github.com/Misakago/langcore-live2d-studio
+
+5. 【Agent / 自动化】xikhar/pixelcore（⭐ 2648）
    An Agent Skill for making pixel art games and animations
    https://github.com/xikhar/pixelcore
 
