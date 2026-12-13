@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Sat, 12 Dec 2026 12:24:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:09:56 GMT</lastBuildDate>
     <item>
       <title>[GitHub] HKUDS/Game-Anything</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
@@ -60,22 +60,16 @@
       <pubDate>Mon, 07 Dec 2026 01:16:07 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] EL4CTEO/rust-blender-mcp</title>
-      <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Blender MCP, in Rust. 20x faster tool calls.</description>
-      <pubDate>Thu, 03 Dec 2026 19:33:16 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] erkamyaman/sleepytoken</title>
       <link>https://github.com/erkamyaman/sleepytoken</link>
       <description>Agent / 自动化 / AI 编程工具 · Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</description>
       <pubDate>Tue, 08 Dec 2026 11:07:44 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] DimitriFourny/vibeOS</title>
-      <link>https://github.com/DimitriFourny/vibeOS</link>
-      <description>模型 / 推理加速 · From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</description>
-      <pubDate>Fri, 04 Dec 2026 07:40:42 GMT</pubDate>
+      <title>[GitHub] maobao-ai/banana3-25d-parallax</title>
+      <link>https://github.com/maobao-ai/banana3-25d-parallax</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</description>
+      <pubDate>Wed, 09 Dec 2026 16:31:18 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] NVlabs/nanolize</title>
@@ -84,10 +78,16 @@
       <pubDate>Fri, 04 Dec 2026 16:03:58 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] maobao-ai/banana3-25d-parallax</title>
-      <link>https://github.com/maobao-ai/banana3-25d-parallax</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</description>
-      <pubDate>Wed, 09 Dec 2026 16:31:18 GMT</pubDate>
+      <title>[GitHub] DimitriFourny/vibeOS</title>
+      <link>https://github.com/DimitriFourny/vibeOS</link>
+      <description>模型 / 推理加速 · From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.</description>
+      <pubDate>Fri, 04 Dec 2026 07:40:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] 51bodila/awesome-chatgpt-trading</title>
+      <link>https://github.com/51bodila/awesome-chatgpt-trading</link>
+      <description>Agent / 自动化 / AI 编程工具 · Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.</description>
+      <pubDate>Fri, 11 Dec 2026 21:31:11 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] aporiafox/AI-Xue</title>

@@ -1,24 +1,24 @@
-🔥 海外 AI 一手信息差日报（2026-12-12）
+🔥 海外 AI 一手信息差日报（2026-12-13）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 6368）
+1. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 6730）
    Game-Anything: Play Games. Learn Anything
    https://github.com/HKUDS/Game-Anything
 
-2. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 5460）
+2. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 5992）
    Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model,
    https://github.com/51bodila/all-uncensored-ai
 
-3. 【模型 / 推理加速】Covex-Code/covex-neuron（⭐ 3474）
+3. 【模型 / 推理加速】Covex-Code/covex-neuron（⭐ 3475）
    Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
    https://github.com/Covex-Code/covex-neuron
 
-4. 【Agent / 自动化】Misakago/langcore-live2d-studio（⭐ 2802）
+4. 【Agent / 自动化】Misakago/langcore-live2d-studio（⭐ 3011）
    Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face t
    https://github.com/Misakago/langcore-live2d-studio
 
-5. 【Agent / 自动化】xikhar/pixelcore（⭐ 2648）
+5. 【Agent / 自动化】xikhar/pixelcore（⭐ 2749）
    An Agent Skill for making pixel art games and animations
    https://github.com/xikhar/pixelcore
 

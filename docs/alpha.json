@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:24:54.612Z",
+  "generatedAt": "2026-12-13T10:09:56.904Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 6368,
+      "stars": 6730,
       "points": 0,
-      "comments": 24,
+      "comments": 17,
       "publishedAt": "2026-12-06T05:12:35Z",
       "tags": [
         "Agent / 自动化",
@@ -30,9 +30,9 @@
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "language": "Python",
-      "stars": 5460,
+      "stars": 5992,
       "points": 0,
-      "comments": 38,
+      "comments": 39,
       "publishedAt": "2026-12-10T16:25:28Z",
       "tags": [
         "模型 / 推理加速"
@@ -46,9 +46,9 @@
       "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
       "url": "https://github.com/Covex-Code/covex-neuron",
       "language": "Python",
-      "stars": 3474,
+      "stars": 3475,
       "points": 0,
-      "comments": 11,
+      "comments": 13,
       "publishedAt": "2026-12-05T14:06:06Z",
       "tags": [
         "模型 / 推理加速"
@@ -62,9 +62,9 @@
       "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "language": "TypeScript",
-      "stars": 2802,
+      "stars": 3011,
       "points": 0,
-      "comments": 38,
+      "comments": 33,
       "publishedAt": "2026-12-09T12:17:22Z",
       "tags": [
         "Agent / 自动化",
@@ -79,7 +79,7 @@
       "summary": "An Agent Skill for making pixel art games and animations",
       "url": "https://github.com/xikhar/pixelcore",
       "language": "JavaScript",
-      "stars": 2648,
+      "stars": 2749,
       "points": 0,
       "comments": 5,
       "publishedAt": "2026-12-04T00:52:37Z",
@@ -96,9 +96,9 @@
       "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "language": "Rust",
-      "stars": 2599,
+      "stars": 2721,
       "points": 0,
-      "comments": 28,
+      "comments": 13,
       "publishedAt": "2026-12-07T06:58:03Z",
       "tags": [
         "Agent / 自动化"
@@ -112,9 +112,9 @@
       "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "language": "Python",
-      "stars": 2327,
+      "stars": 2636,
       "points": 0,
-      "comments": 8,
+      "comments": 9,
       "publishedAt": "2026-12-10T15:21:20Z",
       "tags": [
         "模型 / 推理加速"
@@ -128,9 +128,9 @@
       "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
       "url": "https://github.com/QwinkleTee/fastsh",
       "language": "Rust",
-      "stars": 2020,
+      "stars": 2087,
       "points": 0,
-      "comments": 40,
+      "comments": 42,
       "publishedAt": "2026-12-06T10:15:16Z",
       "tags": [
         "MCP / 协议生态"
@@ -144,7 +144,7 @@
       "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "url": "https://github.com/liebridunin1973/meshmuse",
       "language": "Multi",
-      "stars": 1435,
+      "stars": 1438,
       "points": 0,
       "comments": 17,
       "publishedAt": "2026-12-07T01:16:07Z",
@@ -155,52 +155,36 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1482595583",
-      "source": "GitHub",
-      "title": "EL4CTEO/rust-blender-mcp",
-      "summary": "Blender MCP, in Rust. 20x faster tool calls.",
-      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "language": "Rust",
-      "stars": 1355,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-12-03T19:33:16Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
       "id": "gh-1488346047",
       "source": "GitHub",
       "title": "erkamyaman/sleepytoken",
       "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "language": "Rust",
-      "stars": 1009,
+      "stars": 1118,
       "points": 0,
-      "comments": 44,
+      "comments": 38,
       "publishedAt": "2026-12-08T11:07:44Z",
       "tags": [
         "Agent / 自动化",
         "AI 编程工具"
       ],
-      "alphaScore": 99
+      "alphaScore": 100
     },
     {
-      "id": "gh-1483184272",
+      "id": "gh-1490162767",
       "source": "GitHub",
-      "title": "DimitriFourny/vibeOS",
-      "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "url": "https://github.com/DimitriFourny/vibeOS",
-      "language": "Rust",
-      "stars": 1002,
+      "title": "maobao-ai/banana3-25d-parallax",
+      "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "language": "Python",
+      "stars": 1040,
       "points": 0,
-      "comments": 7,
-      "publishedAt": "2026-12-04T07:40:42Z",
+      "comments": 0,
+      "publishedAt": "2026-12-09T16:31:18Z",
       "tags": [
-        "模型 / 推理加速"
+        "Agent / 自动化",
+        "MCP / 协议生态"
       ],
       "alphaScore": 99
     },
@@ -211,30 +195,46 @@
       "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
       "url": "https://github.com/NVlabs/nanolize",
       "language": "Python",
-      "stars": 989,
+      "stars": 1030,
       "points": 0,
-      "comments": 16,
+      "comments": 17,
       "publishedAt": "2026-12-04T16:03:58Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 98
+      "alphaScore": 99
     },
     {
-      "id": "gh-1490162767",
+      "id": "gh-1483184272",
       "source": "GitHub",
-      "title": "maobao-ai/banana3-25d-parallax",
-      "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-      "language": "Python",
-      "stars": 974,
+      "title": "DimitriFourny/vibeOS",
+      "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "language": "Rust",
+      "stars": 1015,
       "points": 0,
-      "comments": 0,
-      "publishedAt": "2026-12-09T16:31:18Z",
+      "comments": 7,
+      "publishedAt": "2026-12-04T07:40:42Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 99
+    },
+    {
+      "id": "gh-1493205784",
+      "source": "GitHub",
+      "title": "51bodila/awesome-chatgpt-trading",
+      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "language": "Python",
+      "stars": 933,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-12-11T21:31:11Z",
       "tags": [
         "Agent / 自动化",
-        "MCP / 协议生态"
+        "AI 编程工具"
       ],
       "alphaScore": 98
     },
@@ -245,7 +245,7 @@
       "summary": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
       "url": "https://github.com/aporiafox/AI-Xue",
       "language": "Typst",
-      "stars": 859,
+      "stars": 891,
       "points": 0,
       "comments": 1,
       "publishedAt": "2026-12-04T04:57:01Z",
