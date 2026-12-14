@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-13）
+🔥 海外 AI 一手信息差日报（2026-12-14）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 6730）
+1. 【Agent / 自动化】HKUDS/Game-Anything（⭐ 7217）
    Game-Anything: Play Games. Learn Anything
    https://github.com/HKUDS/Game-Anything
 
-2. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 5992）
+2. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 6481）
    Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model,
    https://github.com/51bodila/all-uncensored-ai
 
-3. 【模型 / 推理加速】Covex-Code/covex-neuron（⭐ 3475）
+3. 【模型 / 推理加速】Covex-Code/covex-neuron（⭐ 3471）
    Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
    https://github.com/Covex-Code/covex-neuron
 
-4. 【Agent / 自动化】Misakago/langcore-live2d-studio（⭐ 3011）
-   Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face t
-   https://github.com/Misakago/langcore-live2d-studio
+4. 【Agent / 自动化】sai2fast/zword（⭐ 2888）
+   The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backe
+   https://github.com/sai2fast/zword
 
-5. 【Agent / 自动化】xikhar/pixelcore（⭐ 2749）
-   An Agent Skill for making pixel art games and animations
-   https://github.com/xikhar/pixelcore
+5. 【模型 / 推理加速】RitOnchain/awesome-free-ai-apis（⭐ 2792）
+   Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a m
+   https://github.com/RitOnchain/awesome-free-ai-apis
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/

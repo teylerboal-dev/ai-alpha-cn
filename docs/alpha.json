@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:09:56.904Z",
+  "generatedAt": "2026-12-14T10:55:29.998Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 6730,
+      "stars": 7217,
       "points": 0,
-      "comments": 17,
+      "comments": 23,
       "publishedAt": "2026-12-06T05:12:35Z",
       "tags": [
         "Agent / 自动化",
@@ -30,9 +30,9 @@
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "language": "Python",
-      "stars": 5992,
+      "stars": 6481,
       "points": 0,
-      "comments": 39,
+      "comments": 40,
       "publishedAt": "2026-12-10T16:25:28Z",
       "tags": [
         "模型 / 推理加速"
@@ -46,46 +46,12 @@
       "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
       "url": "https://github.com/Covex-Code/covex-neuron",
       "language": "Python",
-      "stars": 3475,
+      "stars": 3471,
       "points": 0,
-      "comments": 13,
+      "comments": 11,
       "publishedAt": "2026-12-05T14:06:06Z",
       "tags": [
         "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1489850156",
-      "source": "GitHub",
-      "title": "Misakago/langcore-live2d-studio",
-      "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "language": "TypeScript",
-      "stars": 3011,
-      "points": 0,
-      "comments": 33,
-      "publishedAt": "2026-12-09T12:17:22Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1482853152",
-      "source": "GitHub",
-      "title": "xikhar/pixelcore",
-      "summary": "An Agent Skill for making pixel art games and animations",
-      "url": "https://github.com/xikhar/pixelcore",
-      "language": "JavaScript",
-      "stars": 2749,
-      "points": 0,
-      "comments": 5,
-      "publishedAt": "2026-12-04T00:52:37Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -96,9 +62,9 @@
       "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "language": "Rust",
-      "stars": 2721,
+      "stars": 2888,
       "points": 0,
-      "comments": 13,
+      "comments": 18,
       "publishedAt": "2026-12-07T06:58:03Z",
       "tags": [
         "Agent / 自动化"
@@ -112,9 +78,9 @@
       "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "language": "Python",
-      "stars": 2636,
+      "stars": 2792,
       "points": 0,
-      "comments": 9,
+      "comments": 11,
       "publishedAt": "2026-12-10T15:21:20Z",
       "tags": [
         "模型 / 推理加速"
@@ -128,9 +94,9 @@
       "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
       "url": "https://github.com/QwinkleTee/fastsh",
       "language": "Rust",
-      "stars": 2087,
+      "stars": 2168,
       "points": 0,
-      "comments": 42,
+      "comments": 52,
       "publishedAt": "2026-12-06T10:15:16Z",
       "tags": [
         "MCP / 协议生态"
@@ -144,7 +110,7 @@
       "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "url": "https://github.com/liebridunin1973/meshmuse",
       "language": "Multi",
-      "stars": 1438,
+      "stars": 1451,
       "points": 0,
       "comments": 17,
       "publishedAt": "2026-12-07T01:16:07Z",
@@ -161,9 +127,9 @@
       "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "language": "Rust",
-      "stars": 1118,
+      "stars": 1340,
       "points": 0,
-      "comments": 38,
+      "comments": 23,
       "publishedAt": "2026-12-08T11:07:44Z",
       "tags": [
         "Agent / 自动化",
@@ -178,7 +144,7 @@
       "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
       "language": "Python",
-      "stars": 1040,
+      "stars": 1124,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-09T16:31:18Z",
@@ -186,40 +152,7 @@
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 99
-    },
-    {
-      "id": "gh-1483717271",
-      "source": "GitHub",
-      "title": "NVlabs/nanolize",
-      "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "url": "https://github.com/NVlabs/nanolize",
-      "language": "Python",
-      "stars": 1030,
-      "points": 0,
-      "comments": 17,
-      "publishedAt": "2026-12-04T16:03:58Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 99
-    },
-    {
-      "id": "gh-1483184272",
-      "source": "GitHub",
-      "title": "DimitriFourny/vibeOS",
-      "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "url": "https://github.com/DimitriFourny/vibeOS",
-      "language": "Rust",
-      "stars": 1015,
-      "points": 0,
-      "comments": 7,
-      "publishedAt": "2026-12-04T07:40:42Z",
-      "tags": [
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 99
+      "alphaScore": 100
     },
     {
       "id": "gh-1493205784",
@@ -228,31 +161,98 @@
       "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
       "language": "Python",
-      "stars": 933,
+      "stars": 1022,
       "points": 0,
-      "comments": 1,
+      "comments": 3,
       "publishedAt": "2026-12-11T21:31:11Z",
       "tags": [
         "Agent / 自动化",
         "AI 编程工具"
       ],
+      "alphaScore": 99
+    },
+    {
+      "id": "gh-1488161652",
+      "source": "GitHub",
+      "title": "mikutyan4/P-Accept",
+      "summary": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "language": "Python",
+      "stars": 974,
+      "points": 0,
+      "comments": 16,
+      "publishedAt": "2026-12-08T08:20:41Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
       "alphaScore": 98
     },
     {
-      "id": "gh-1483042315",
+      "id": "gh-1487695960",
       "source": "GitHub",
-      "title": "aporiafox/AI-Xue",
-      "summary": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "language": "Typst",
-      "stars": 891,
+      "title": "DominikScholz/walzer",
+      "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "url": "https://github.com/DominikScholz/walzer",
+      "language": "TypeScript",
+      "stars": 794,
       "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-04T04:57:01Z",
+      "comments": 12,
+      "publishedAt": "2026-12-07T22:52:50Z",
       "tags": [
-        "模型 / 推理加速"
+        "AI 编程工具"
       ],
-      "alphaScore": 97
+      "alphaScore": 95
+    },
+    {
+      "id": "gh-1493468849",
+      "source": "GitHub",
+      "title": "hejingzhouai/geminidock",
+      "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "language": "Python",
+      "stars": 741,
+      "points": 0,
+      "comments": 4,
+      "publishedAt": "2026-12-12T03:51:51Z",
+      "tags": [
+        "MCP / 协议生态",
+        "AI 编程工具"
+      ],
+      "alphaScore": 95
+    },
+    {
+      "id": "gh-1486936754",
+      "source": "GitHub",
+      "title": "onuncapca1973/patchmind-free-api-for-blender",
+      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "language": "Multi",
+      "stars": 717,
+      "points": 0,
+      "comments": 14,
+      "publishedAt": "2026-12-07T11:16:52Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 94
+    },
+    {
+      "id": "gh-1485631751",
+      "source": "GitHub",
+      "title": "mingzi206-gh/GemBridge",
+      "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+      "url": "https://github.com/mingzi206-gh/GemBridge",
+      "language": "Python",
+      "stars": 620,
+      "points": 0,
+      "comments": 3,
+      "publishedAt": "2026-12-06T10:15:39Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 92
     }
   ]
 }
