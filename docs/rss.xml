@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Mon, 14 Dec 2026 10:55:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:56:29 GMT</lastBuildDate>
     <item>
       <title>[GitHub] HKUDS/Game-Anything</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
@@ -18,10 +18,10 @@
       <pubDate>Thu, 10 Dec 2026 16:25:28 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] Covex-Code/covex-neuron</title>
-      <link>https://github.com/Covex-Code/covex-neuron</link>
-      <description>模型 / 推理加速 · Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.</description>
-      <pubDate>Sat, 05 Dec 2026 14:06:06 GMT</pubDate>
+      <title>[GitHub] walidboulanouar/freefall</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
+      <pubDate>Tue, 15 Dec 2026 00:03:35 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] sai2fast/zword</title>
@@ -42,22 +42,28 @@
       <pubDate>Sun, 06 Dec 2026 10:15:16 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] liebridunin1973/meshmuse</title>
-      <link>https://github.com/liebridunin1973/meshmuse</link>
-      <description>MCP / 协议生态 / 模型 / 推理加速 · AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.</description>
-      <pubDate>Mon, 07 Dec 2026 01:16:07 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] erkamyaman/sleepytoken</title>
       <link>https://github.com/erkamyaman/sleepytoken</link>
       <description>Agent / 自动化 / AI 编程工具 · Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</description>
       <pubDate>Tue, 08 Dec 2026 11:07:44 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] maobao-ai/banana3-25d-parallax</title>
-      <link>https://github.com/maobao-ai/banana3-25d-parallax</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</description>
-      <pubDate>Wed, 09 Dec 2026 16:31:18 GMT</pubDate>
+      <title>[GitHub] doorlessai/explainer-video</title>
+      <link>https://github.com/doorlessai/explainer-video</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity &amp; Cursor.</description>
+      <pubDate>Sun, 06 Dec 2026 11:32:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] liebridunin1973/meshmuse</title>
+      <link>https://github.com/liebridunin1973/meshmuse</link>
+      <description>MCP / 协议生态 / 模型 / 推理加速 · AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.</description>
+      <pubDate>Mon, 07 Dec 2026 01:16:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] mikutyan4/P-Accept</title>
+      <link>https://github.com/mikutyan4/P-Accept</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Calibrated paper acceptance probability &amp; positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.</description>
+      <pubDate>Tue, 08 Dec 2026 08:20:41 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] 51bodila/awesome-chatgpt-trading</title>
@@ -66,10 +72,10 @@
       <pubDate>Fri, 11 Dec 2026 21:31:11 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] mikutyan4/P-Accept</title>
-      <link>https://github.com/mikutyan4/P-Accept</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Calibrated paper acceptance probability &amp; positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.</description>
-      <pubDate>Tue, 08 Dec 2026 08:20:41 GMT</pubDate>
+      <title>[GitHub] zhenbai123/GPT-code-video-skills</title>
+      <link>https://github.com/zhenbai123/GPT-code-video-skills</link>
+      <description>MCP / 协议生态 / 模型 / 推理加速 · GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本</description>
+      <pubDate>Sat, 12 Dec 2026 08:03:30 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] DominikScholz/walzer</title>
@@ -84,16 +90,16 @@
       <pubDate>Sat, 12 Dec 2026 03:51:51 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] onuncapca1973/patchmind-free-api-for-blender</title>
-      <link>https://github.com/onuncapca1973/patchmind-free-api-for-blender</link>
-      <description>前沿开源 · Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.</description>
-      <pubDate>Mon, 07 Dec 2026 11:16:52 GMT</pubDate>
+      <title>[GitHub] cayden970207/nb3-pixel-character-craft</title>
+      <link>https://github.com/cayden970207/nb3-pixel-character-craft</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler.</description>
+      <pubDate>Sun, 13 Dec 2026 03:00:55 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] mingzi206-gh/GemBridge</title>
-      <link>https://github.com/mingzi206-gh/GemBridge</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.</description>
-      <pubDate>Sun, 06 Dec 2026 10:15:39 GMT</pubDate>
+      <title>[HackerNews] Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
+      <link>https://news.ycombinator.com/item?id=50891739</link>
+      <description>Agent / 自动化 · Hacker News 社区热议帖</description>
+      <pubDate>Mon, 14 Dec 2026 15:50:47 GMT</pubDate>
     </item>
   </channel>
 </rss>
