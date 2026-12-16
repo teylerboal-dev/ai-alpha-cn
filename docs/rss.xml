@@ -4,24 +4,18 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Tue, 15 Dec 2026 16:56:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:15:22 GMT</lastBuildDate>
     <item>
-      <title>[GitHub] HKUDS/Game-Anything</title>
-      <link>https://github.com/HKUDS/Game-Anything</link>
-      <description>Agent / 自动化 / 模型 / 推理加速 · Game-Anything: Play Games. Learn Anything</description>
-      <pubDate>Sun, 06 Dec 2026 05:12:35 GMT</pubDate>
+      <title>[GitHub] walidboulanouar/freefall</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
+      <pubDate>Tue, 15 Dec 2026 00:03:35 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] 51bodila/all-uncensored-ai</title>
       <link>https://github.com/51bodila/all-uncensored-ai</link>
       <description>模型 / 推理加速 · Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.</description>
       <pubDate>Thu, 10 Dec 2026 16:25:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] walidboulanouar/freefall</title>
-      <link>https://github.com/walidboulanouar/freefall</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
-      <pubDate>Tue, 15 Dec 2026 00:03:35 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] sai2fast/zword</title>
@@ -36,28 +30,10 @@
       <pubDate>Thu, 10 Dec 2026 15:21:20 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] QwinkleTee/fastsh</title>
-      <link>https://github.com/QwinkleTee/fastsh</link>
-      <description>MCP / 协议生态 · Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</description>
-      <pubDate>Sun, 06 Dec 2026 10:15:16 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] erkamyaman/sleepytoken</title>
       <link>https://github.com/erkamyaman/sleepytoken</link>
       <description>Agent / 自动化 / AI 编程工具 · Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</description>
       <pubDate>Tue, 08 Dec 2026 11:07:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] doorlessai/explainer-video</title>
-      <link>https://github.com/doorlessai/explainer-video</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity &amp; Cursor.</description>
-      <pubDate>Sun, 06 Dec 2026 11:32:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] liebridunin1973/meshmuse</title>
-      <link>https://github.com/liebridunin1973/meshmuse</link>
-      <description>MCP / 协议生态 / 模型 / 推理加速 · AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.</description>
-      <pubDate>Mon, 07 Dec 2026 01:16:07 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] mikutyan4/P-Accept</title>
@@ -72,16 +48,22 @@
       <pubDate>Fri, 11 Dec 2026 21:31:11 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] future-agi/omega</title>
+      <link>https://github.com/future-agi/omega</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</description>
+      <pubDate>Thu, 10 Dec 2026 07:24:56 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] zhenbai123/GPT-code-video-skills</title>
       <link>https://github.com/zhenbai123/GPT-code-video-skills</link>
       <description>MCP / 协议生态 / 模型 / 推理加速 · GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本</description>
       <pubDate>Sat, 12 Dec 2026 08:03:30 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] DominikScholz/walzer</title>
-      <link>https://github.com/DominikScholz/walzer</link>
-      <description>AI 编程工具 · The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.</description>
-      <pubDate>Mon, 07 Dec 2026 22:52:50 GMT</pubDate>
+      <title>[GitHub] cayden970207/nb3-pixel-character-craft</title>
+      <link>https://github.com/cayden970207/nb3-pixel-character-craft</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler.</description>
+      <pubDate>Sun, 13 Dec 2026 03:00:55 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] hejingzhouai/geminidock</title>
@@ -90,10 +72,28 @@
       <pubDate>Sat, 12 Dec 2026 03:51:51 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] cayden970207/nb3-pixel-character-craft</title>
-      <link>https://github.com/cayden970207/nb3-pixel-character-craft</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler.</description>
-      <pubDate>Sun, 13 Dec 2026 03:00:55 GMT</pubDate>
+      <title>[GitHub] anomalyco/baku</title>
+      <link>https://github.com/anomalyco/baku</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)</description>
+      <pubDate>Tue, 08 Dec 2026 14:52:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] DominikScholz/walzer</title>
+      <link>https://github.com/DominikScholz/walzer</link>
+      <description>AI 编程工具 · The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.</description>
+      <pubDate>Mon, 07 Dec 2026 22:52:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] O2eg/prompt-and-agent-engineering</title>
+      <link>https://github.com/O2eg/prompt-and-agent-engineering</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.</description>
+      <pubDate>Thu, 10 Dec 2026 21:52:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] Exploit-Garbage/Plumb</title>
+      <link>https://github.com/Exploit-Garbage/Plumb</link>
+      <description>Agent / 自动化 / AI 编程工具 · Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.</description>
+      <pubDate>Sat, 12 Dec 2026 12:06:44 GMT</pubDate>
     </item>
     <item>
       <title>[HackerNews] Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
