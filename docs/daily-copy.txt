@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-16）
+🔥 海外 AI 一手信息差日报（2026-12-17）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】walidboulanouar/freefall（⭐ 12233）
+1. 【Agent / 自动化】walidboulanouar/freefall（⭐ 19576）
    The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w
    https://github.com/walidboulanouar/freefall
 
-2. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 7068）
+2. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 7174）
    Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model,
    https://github.com/51bodila/all-uncensored-ai
 
-3. 【Agent / 自动化】sai2fast/zword（⭐ 3117）
-   The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backe
-   https://github.com/sai2fast/zword
-
-4. 【模型 / 推理加速】RitOnchain/awesome-free-ai-apis（⭐ 3017）
+3. 【模型 / 推理加速】RitOnchain/awesome-free-ai-apis（⭐ 3048）
    Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a m
    https://github.com/RitOnchain/awesome-free-ai-apis
 
-5. 【Agent / 自动化】erkamyaman/sleepytoken（⭐ 1908）
+4. 【Agent / 自动化】erkamyaman/sleepytoken（⭐ 2047）
    Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
    https://github.com/erkamyaman/sleepytoken
+
+5. 【Agent / 自动化】future-agi/omega（⭐ 1487）
+   Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (A
+   https://github.com/future-agi/omega
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
