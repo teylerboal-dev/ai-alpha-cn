@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Fri, 18 Dec 2026 02:36:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:27:16 GMT</lastBuildDate>
     <item>
       <title>[GitHub] walidboulanouar/freefall</title>
       <link>https://github.com/walidboulanouar/freefall</link>
@@ -18,16 +18,16 @@
       <pubDate>Thu, 10 Dec 2026 16:25:28 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] RitOnchain/awesome-free-ai-apis</title>
-      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
-      <description>模型 / 推理加速 · Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</description>
-      <pubDate>Thu, 10 Dec 2026 15:21:20 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] lymvista/DeskDive</title>
       <link>https://github.com/lymvista/DeskDive</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.</description>
       <pubDate>Tue, 15 Dec 2026 09:45:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] RitOnchain/awesome-free-ai-apis</title>
+      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
+      <description>模型 / 推理加速 · Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</description>
+      <pubDate>Thu, 10 Dec 2026 15:21:20 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] future-agi/omega</title>
@@ -42,22 +42,10 @@
       <pubDate>Wed, 16 Dec 2026 14:01:50 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] 51bodila/awesome-chatgpt-trading</title>
-      <link>https://github.com/51bodila/awesome-chatgpt-trading</link>
-      <description>Agent / 自动化 / AI 编程工具 · Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.</description>
-      <pubDate>Fri, 11 Dec 2026 21:31:11 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] nexu-io/opentv</title>
       <link>https://github.com/nexu-io/opentv</link>
       <description>Agent / 自动化 / MCP / 协议生态 · 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.</description>
       <pubDate>Mon, 14 Dec 2026 16:35:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] zhenbai123/GPT-code-video-skills</title>
-      <link>https://github.com/zhenbai123/GPT-code-video-skills</link>
-      <description>MCP / 协议生态 / 模型 / 推理加速 · GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本</description>
-      <pubDate>Sat, 12 Dec 2026 08:03:30 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] cayden970207/nb3-pixel-character-craft</title>
@@ -66,10 +54,28 @@
       <pubDate>Sun, 13 Dec 2026 03:00:55 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] 51bodila/awesome-chatgpt-trading</title>
+      <link>https://github.com/51bodila/awesome-chatgpt-trading</link>
+      <description>Agent / 自动化 / AI 编程工具 · Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.</description>
+      <pubDate>Fri, 11 Dec 2026 21:31:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] zhenbai123/GPT-code-video-skills</title>
+      <link>https://github.com/zhenbai123/GPT-code-video-skills</link>
+      <description>MCP / 协议生态 / 模型 / 推理加速 · GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本</description>
+      <pubDate>Sat, 12 Dec 2026 08:03:30 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] O2eg/prompt-and-agent-engineering</title>
       <link>https://github.com/O2eg/prompt-and-agent-engineering</link>
       <description>Agent / 自动化 / MCP / 协议生态 · A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.</description>
       <pubDate>Thu, 10 Dec 2026 21:52:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] stefaniaeth2/uncensored-ai-photo-video-generator</title>
+      <link>https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator</link>
+      <description>前沿开源 · Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com</description>
+      <pubDate>Fri, 18 Dec 2026 16:12:00 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] hejingzhouai/geminidock</title>
@@ -78,22 +84,16 @@
       <pubDate>Sat, 12 Dec 2026 03:51:51 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] TiElixir/blender-anything</title>
+      <link>https://github.com/TiElixir/blender-anything</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.</description>
+      <pubDate>Wed, 16 Dec 2026 12:56:18 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] lmdk321321/AI-API-Gateway-Rankings</title>
       <link>https://github.com/lmdk321321/AI-API-Gateway-Rankings</link>
       <description>AI 编程工具 / 模型 / 推理加速 · AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison </description>
       <pubDate>Fri, 11 Dec 2026 07:08:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] Exploit-Garbage/Plumb</title>
-      <link>https://github.com/Exploit-Garbage/Plumb</link>
-      <description>Agent / 自动化 / AI 编程工具 · Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.</description>
-      <pubDate>Sat, 12 Dec 2026 12:06:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] xsser/agx</title>
-      <link>https://github.com/xsser/agx</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · 2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Terminal TUI.</description>
-      <pubDate>Sat, 12 Dec 2026 09:11:12 GMT</pubDate>
     </item>
   </channel>
 </rss>

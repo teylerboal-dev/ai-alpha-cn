@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:36:11.172Z",
+  "generatedAt": "2026-12-19T02:27:16.943Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
       "language": "Python",
-      "stars": 26327,
+      "stars": 30852,
       "points": 0,
-      "comments": 1661,
+      "comments": 1918,
       "publishedAt": "2026-12-15T00:03:35Z",
       "tags": [
         "Agent / 自动化",
@@ -30,26 +30,10 @@
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "language": "Python",
-      "stars": 7473,
+      "stars": 7959,
       "points": 0,
       "comments": 68,
       "publishedAt": "2026-12-10T16:25:28Z",
-      "tags": [
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1491482026",
-      "source": "GitHub",
-      "title": "RitOnchain/awesome-free-ai-apis",
-      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "language": "Python",
-      "stars": 3148,
-      "points": 0,
-      "comments": 13,
-      "publishedAt": "2026-12-10T15:21:20Z",
       "tags": [
         "模型 / 推理加速"
       ],
@@ -62,13 +46,29 @@
       "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "url": "https://github.com/lymvista/DeskDive",
       "language": "Rust",
-      "stars": 2345,
+      "stars": 3365,
       "points": 0,
-      "comments": 56,
+      "comments": 74,
       "publishedAt": "2026-12-15T09:45:49Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1491482026",
+      "source": "GitHub",
+      "title": "RitOnchain/awesome-free-ai-apis",
+      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "language": "Python",
+      "stars": 3198,
+      "points": 0,
+      "comments": 15,
+      "publishedAt": "2026-12-10T15:21:20Z",
+      "tags": [
+        "模型 / 推理加速"
       ],
       "alphaScore": 100
     },
@@ -79,9 +79,9 @@
       "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "url": "https://github.com/future-agi/omega",
       "language": "TypeScript",
-      "stars": 1843,
+      "stars": 2060,
       "points": 0,
-      "comments": 110,
+      "comments": 71,
       "publishedAt": "2026-12-10T07:24:56Z",
       "tags": [
         "Agent / 自动化",
@@ -96,29 +96,12 @@
       "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "url": "https://github.com/SirilLM/siri-llm",
       "language": "JavaScript",
-      "stars": 1620,
+      "stars": 2052,
       "points": 0,
-      "comments": 21,
+      "comments": 19,
       "publishedAt": "2026-12-16T14:01:50Z",
       "tags": [
         "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1493205784",
-      "source": "GitHub",
-      "title": "51bodila/awesome-chatgpt-trading",
-      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "language": "Python",
-      "stars": 1166,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-12-11T21:31:11Z",
-      "tags": [
-        "Agent / 自动化",
-        "AI 编程工具"
       ],
       "alphaScore": 100
     },
@@ -129,7 +112,7 @@
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "url": "https://github.com/nexu-io/opentv",
       "language": "TypeScript",
-      "stars": 1094,
+      "stars": 1480,
       "points": 0,
       "comments": 34,
       "publishedAt": "2026-12-14T16:35:31Z",
@@ -140,30 +123,13 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1493660300",
-      "source": "GitHub",
-      "title": "zhenbai123/GPT-code-video-skills",
-      "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-      "language": "Python",
-      "stars": 1081,
-      "points": 0,
-      "comments": 4,
-      "publishedAt": "2026-12-12T08:03:30Z",
-      "tags": [
-        "MCP / 协议生态",
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
       "id": "gh-1494579297",
       "source": "GitHub",
       "title": "cayden970207/nb3-pixel-character-craft",
       "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
       "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "language": "Python",
-      "stars": 1076,
+      "stars": 1190,
       "points": 0,
       "comments": 3,
       "publishedAt": "2026-12-13T03:00:55Z",
@@ -174,19 +140,69 @@
       "alphaScore": 100
     },
     {
+      "id": "gh-1493205784",
+      "source": "GitHub",
+      "title": "51bodila/awesome-chatgpt-trading",
+      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "language": "Python",
+      "stars": 1185,
+      "points": 0,
+      "comments": 3,
+      "publishedAt": "2026-12-11T21:31:11Z",
+      "tags": [
+        "Agent / 自动化",
+        "AI 编程工具"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1493660300",
+      "source": "GitHub",
+      "title": "zhenbai123/GPT-code-video-skills",
+      "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "language": "Python",
+      "stars": 1123,
+      "points": 0,
+      "comments": 4,
+      "publishedAt": "2026-12-12T08:03:30Z",
+      "tags": [
+        "MCP / 协议生态",
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 100
+    },
+    {
       "id": "gh-1491887366",
       "source": "GitHub",
       "title": "O2eg/prompt-and-agent-engineering",
       "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
       "url": "https://github.com/O2eg/prompt-and-agent-engineering",
       "language": "Python",
-      "stars": 961,
+      "stars": 1016,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-10T21:52:25Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
+      ],
+      "alphaScore": 99
+    },
+    {
+      "id": "gh-1502267087",
+      "source": "GitHub",
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "language": "Multi",
+      "stars": 959,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-18T16:12:00Z",
+      "tags": [
+        "前沿开源"
       ],
       "alphaScore": 98
     },
@@ -197,13 +213,30 @@
       "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
       "url": "https://github.com/hejingzhouai/geminidock",
       "language": "Python",
-      "stars": 891,
+      "stars": 911,
       "points": 0,
-      "comments": 1,
+      "comments": 0,
       "publishedAt": "2026-12-12T03:51:51Z",
       "tags": [
         "MCP / 协议生态",
         "AI 编程工具"
+      ],
+      "alphaScore": 97
+    },
+    {
+      "id": "gh-1499238862",
+      "source": "GitHub",
+      "title": "TiElixir/blender-anything",
+      "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "language": "Python",
+      "stars": 899,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-16T12:56:18Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
       ],
       "alphaScore": 97
     },
@@ -214,49 +247,15 @@
       "summary": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
       "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
       "language": "HTML",
-      "stars": 832,
+      "stars": 886,
       "points": 0,
-      "comments": 17,
+      "comments": 19,
       "publishedAt": "2026-12-11T07:08:41Z",
       "tags": [
         "AI 编程工具",
         "模型 / 推理加速"
       ],
-      "alphaScore": 96
-    },
-    {
-      "id": "gh-1493860624",
-      "source": "GitHub",
-      "title": "Exploit-Garbage/Plumb",
-      "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-      "url": "https://github.com/Exploit-Garbage/Plumb",
-      "language": "Python",
-      "stars": 821,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-12T12:06:44Z",
-      "tags": [
-        "Agent / 自动化",
-        "AI 编程工具"
-      ],
-      "alphaScore": 96
-    },
-    {
-      "id": "gh-1493713699",
-      "source": "GitHub",
-      "title": "xsser/agx",
-      "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "url": "https://github.com/xsser/agx",
-      "language": "Python",
-      "stars": 741,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-12T09:11:12Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 95
+      "alphaScore": 97
     }
   ]
 }
