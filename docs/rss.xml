@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Sat, 19 Dec 2026 02:27:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:07:28 GMT</lastBuildDate>
     <item>
       <title>[GitHub] walidboulanouar/freefall</title>
       <link>https://github.com/walidboulanouar/freefall</link>
@@ -12,28 +12,10 @@
       <pubDate>Tue, 15 Dec 2026 00:03:35 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] 51bodila/all-uncensored-ai</title>
-      <link>https://github.com/51bodila/all-uncensored-ai</link>
-      <description>模型 / 推理加速 · Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.</description>
-      <pubDate>Thu, 10 Dec 2026 16:25:28 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] lymvista/DeskDive</title>
       <link>https://github.com/lymvista/DeskDive</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.</description>
+      <description>Agent / 自动化 / MCP / 协议生态 · Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.</description>
       <pubDate>Tue, 15 Dec 2026 09:45:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] RitOnchain/awesome-free-ai-apis</title>
-      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
-      <description>模型 / 推理加速 · Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</description>
-      <pubDate>Thu, 10 Dec 2026 15:21:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] future-agi/omega</title>
-      <link>https://github.com/future-agi/omega</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</description>
-      <pubDate>Thu, 10 Dec 2026 07:24:56 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] SirilLM/siri-llm</title>
@@ -46,6 +28,18 @@
       <link>https://github.com/nexu-io/opentv</link>
       <description>Agent / 自动化 / MCP / 协议生态 · 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.</description>
       <pubDate>Mon, 14 Dec 2026 16:35:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] stefaniaeth2/uncensored-ai-photo-video-generator</title>
+      <link>https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator</link>
+      <description>前沿开源 · Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com</description>
+      <pubDate>Fri, 18 Dec 2026 16:12:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] Bndrwe/bob</title>
+      <link>https://github.com/Bndrwe/bob</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.</description>
+      <pubDate>Fri, 18 Dec 2026 20:56:48 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] cayden970207/nb3-pixel-character-craft</title>
@@ -66,22 +60,10 @@
       <pubDate>Sat, 12 Dec 2026 08:03:30 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] O2eg/prompt-and-agent-engineering</title>
-      <link>https://github.com/O2eg/prompt-and-agent-engineering</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.</description>
-      <pubDate>Thu, 10 Dec 2026 21:52:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] stefaniaeth2/uncensored-ai-photo-video-generator</title>
-      <link>https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator</link>
-      <description>前沿开源 · Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com</description>
-      <pubDate>Fri, 18 Dec 2026 16:12:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] hejingzhouai/geminidock</title>
-      <link>https://github.com/hejingzhouai/geminidock</link>
-      <description>MCP / 协议生态 / AI 编程工具 · GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI</description>
-      <pubDate>Sat, 12 Dec 2026 03:51:51 GMT</pubDate>
+      <title>[GitHub] web-casa/divemakeup</title>
+      <link>https://github.com/web-casa/divemakeup</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 04:27:51 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] TiElixir/blender-anything</title>
@@ -90,10 +72,28 @@
       <pubDate>Wed, 16 Dec 2026 12:56:18 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] IA-pour-adultes/ai-best-video-tool</title>
+      <link>https://github.com/IA-pour-adultes/ai-best-video-tool</link>
+      <description>前沿开源 · Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git</description>
+      <pubDate>Mon, 14 Dec 2026 07:54:36 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] lmdk321321/AI-API-Gateway-Rankings</title>
       <link>https://github.com/lmdk321321/AI-API-Gateway-Rankings</link>
       <description>AI 编程工具 / 模型 / 推理加速 · AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison </description>
       <pubDate>Fri, 11 Dec 2026 07:08:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] xzx34/PaperDraw</title>
+      <link>https://github.com/xzx34/PaperDraw</link>
+      <description>Agent / 自动化 / AI 编程工具 · PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex</description>
+      <pubDate>Wed, 16 Dec 2026 21:50:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] hejingzhouai/geminidock</title>
+      <link>https://github.com/hejingzhouai/geminidock</link>
+      <description>MCP / 协议生态 / AI 编程工具 · GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI</description>
+      <pubDate>Sat, 12 Dec 2026 03:51:51 GMT</pubDate>
     </item>
   </channel>
 </rss>

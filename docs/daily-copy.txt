@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-19）
+🔥 海外 AI 一手信息差日报（2026-12-20）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】walidboulanouar/freefall（⭐ 30852）
+1. 【Agent / 自动化】walidboulanouar/freefall（⭐ 33934）
    The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w
    https://github.com/walidboulanouar/freefall
 
-2. 【模型 / 推理加速】51bodila/all-uncensored-ai（⭐ 7959）
-   Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model,
-   https://github.com/51bodila/all-uncensored-ai
-
-3. 【Agent / 自动化】lymvista/DeskDive（⭐ 3365）
-   Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Ge
+2. 【Agent / 自动化】lymvista/DeskDive（⭐ 4034）
+   Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek /
    https://github.com/lymvista/DeskDive
 
-4. 【模型 / 推理加速】RitOnchain/awesome-free-ai-apis（⭐ 3198）
-   Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a m
-   https://github.com/RitOnchain/awesome-free-ai-apis
+3. 【模型 / 推理加速】SirilLM/siri-llm（⭐ 2262）
+   Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+   https://github.com/SirilLM/siri-llm
 
-5. 【Agent / 自动化】future-agi/omega（⭐ 2060）
-   Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (A
-   https://github.com/future-agi/omega
+4. 【Agent / 自动化】nexu-io/opentv（⭐ 1628）
+   🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click r
+   https://github.com/nexu-io/opentv
+
+5. 【前沿开源】stefaniaeth2/uncensored-ai-photo-video-generator（⭐ 1442）
+   Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already us
+   https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
