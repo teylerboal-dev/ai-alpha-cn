@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:07:28.526Z",
+  "generatedAt": "2026-12-21T02:27:22.078Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
       "language": "Python",
-      "stars": 33934,
+      "stars": 36340,
       "points": 0,
-      "comments": 2082,
+      "comments": 2212,
       "publishedAt": "2026-12-15T00:03:35Z",
       "tags": [
         "Agent / 自动化",
@@ -30,10 +30,27 @@
       "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "url": "https://github.com/lymvista/DeskDive",
       "language": "Rust",
-      "stars": 4034,
+      "stars": 4556,
       "points": 0,
-      "comments": 71,
+      "comments": 79,
       "publishedAt": "2026-12-15T09:45:49Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1502548912",
+      "source": "GitHub",
+      "title": "Bndrwe/bob",
+      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
+      "url": "https://github.com/Bndrwe/bob",
+      "language": "Python",
+      "stars": 2422,
+      "points": 0,
+      "comments": 32,
+      "publishedAt": "2026-12-18T20:56:48Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
@@ -47,9 +64,9 @@
       "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "url": "https://github.com/SirilLM/siri-llm",
       "language": "JavaScript",
-      "stars": 2262,
+      "stars": 2400,
       "points": 0,
-      "comments": 23,
+      "comments": 22,
       "publishedAt": "2026-12-16T14:01:50Z",
       "tags": [
         "模型 / 推理加速"
@@ -63,10 +80,27 @@
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "url": "https://github.com/nexu-io/opentv",
       "language": "TypeScript",
-      "stars": 1628,
+      "stars": 1806,
       "points": 0,
       "comments": 44,
       "publishedAt": "2026-12-14T16:35:31Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1499238862",
+      "source": "GitHub",
+      "title": "TiElixir/blender-anything",
+      "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "language": "Python",
+      "stars": 1626,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-12-16T12:56:18Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
@@ -80,29 +114,12 @@
       "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
       "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
       "language": "Multi",
-      "stars": 1442,
+      "stars": 1445,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-18T16:12:00Z",
       "tags": [
         "前沿开源"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1502548912",
-      "source": "GitHub",
-      "title": "Bndrwe/bob",
-      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-      "url": "https://github.com/Bndrwe/bob",
-      "language": "Python",
-      "stars": 1280,
-      "points": 0,
-      "comments": 6,
-      "publishedAt": "2026-12-18T20:56:48Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -113,7 +130,7 @@
       "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
       "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "language": "Python",
-      "stars": 1253,
+      "stars": 1306,
       "points": 0,
       "comments": 3,
       "publishedAt": "2026-12-13T03:00:55Z",
@@ -124,19 +141,18 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1493205784",
+      "id": "gh-1495995018",
       "source": "GitHub",
-      "title": "51bodila/awesome-chatgpt-trading",
-      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "language": "Python",
-      "stars": 1193,
+      "title": "IA-pour-adultes/ai-best-video-tool",
+      "summary": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "language": "Multi",
+      "stars": 1241,
       "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-12-11T21:31:11Z",
+      "comments": 1,
+      "publishedAt": "2026-12-14T07:54:36Z",
       "tags": [
-        "Agent / 自动化",
-        "AI 编程工具"
+        "前沿开源"
       ],
       "alphaScore": 100
     },
@@ -147,7 +163,7 @@
       "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
       "url": "https://github.com/zhenbai123/GPT-code-video-skills",
       "language": "Python",
-      "stars": 1173,
+      "stars": 1230,
       "points": 0,
       "comments": 4,
       "publishedAt": "2026-12-12T08:03:30Z",
@@ -164,65 +180,15 @@
       "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
       "url": "https://github.com/web-casa/divemakeup",
       "language": "Go",
-      "stars": 1054,
+      "stars": 1192,
       "points": 0,
-      "comments": 1,
+      "comments": 4,
       "publishedAt": "2026-12-17T04:27:51Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 99
-    },
-    {
-      "id": "gh-1499238862",
-      "source": "GitHub",
-      "title": "TiElixir/blender-anything",
-      "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "language": "Python",
-      "stars": 1049,
-      "points": 0,
-      "comments": 0,
-      "publishedAt": "2026-12-16T12:56:18Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 99
-    },
-    {
-      "id": "gh-1495995018",
-      "source": "GitHub",
-      "title": "IA-pour-adultes/ai-best-video-tool",
-      "summary": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-      "language": "Multi",
-      "stars": 997,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-14T07:54:36Z",
-      "tags": [
-        "前沿开源"
-      ],
-      "alphaScore": 99
-    },
-    {
-      "id": "gh-1492318696",
-      "source": "GitHub",
-      "title": "lmdk321321/AI-API-Gateway-Rankings",
-      "summary": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
-      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-      "language": "HTML",
-      "stars": 964,
-      "points": 0,
-      "comments": 20,
-      "publishedAt": "2026-12-11T07:08:41Z",
-      "tags": [
-        "AI 编程工具",
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 98
+      "alphaScore": 100
     },
     {
       "id": "gh-1499845223",
@@ -231,13 +197,30 @@
       "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
       "url": "https://github.com/xzx34/PaperDraw",
       "language": "Python",
-      "stars": 955,
+      "stars": 997,
       "points": 0,
       "comments": 1,
       "publishedAt": "2026-12-16T21:50:17Z",
       "tags": [
         "Agent / 自动化",
         "AI 编程工具"
+      ],
+      "alphaScore": 99
+    },
+    {
+      "id": "gh-1503702522",
+      "source": "GitHub",
+      "title": "Sudhendra/pretrain-index",
+      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "language": "TypeScript",
+      "stars": 948,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-12-19T21:14:14Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
       ],
       "alphaScore": 98
     },
@@ -248,15 +231,32 @@
       "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
       "url": "https://github.com/hejingzhouai/geminidock",
       "language": "Python",
-      "stars": 928,
+      "stars": 934,
       "points": 0,
-      "comments": 1,
+      "comments": 2,
       "publishedAt": "2026-12-12T03:51:51Z",
       "tags": [
         "MCP / 协议生态",
         "AI 编程工具"
       ],
       "alphaScore": 98
+    },
+    {
+      "id": "gh-1496357476",
+      "source": "GitHub",
+      "title": "rustyardorg/rustyard",
+      "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "language": "Rust",
+      "stars": 904,
+      "points": 0,
+      "comments": 26,
+      "publishedAt": "2026-12-14T13:17:13Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 97
     }
   ]
 }
