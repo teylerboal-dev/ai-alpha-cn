@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-21）
+🔥 海外 AI 一手信息差日报（2026-12-22）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】walidboulanouar/freefall（⭐ 36340）
+1. 【Agent / 自动化】walidboulanouar/freefall（⭐ 38784）
    The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w
    https://github.com/walidboulanouar/freefall
 
-2. 【Agent / 自动化】lymvista/DeskDive（⭐ 4556）
+2. 【Agent / 自动化】lymvista/DeskDive（⭐ 5028）
    Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek /
    https://github.com/lymvista/DeskDive
 
-3. 【Agent / 自动化】Bndrwe/bob（⭐ 2422）
-   3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-fr
+3. 【Agent / 自动化】Bndrwe/bob（⭐ 2861）
+   3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark 
    https://github.com/Bndrwe/bob
 
-4. 【模型 / 推理加速】SirilLM/siri-llm（⭐ 2400）
+4. 【模型 / 推理加速】SirilLM/siri-llm（⭐ 2531）
    Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
    https://github.com/SirilLM/siri-llm
 
-5. 【Agent / 自动化】nexu-io/opentv（⭐ 1806）
-   🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click r
-   https://github.com/nexu-io/opentv
+5. 【模型 / 推理加速】julianpatrick73/Anime-AI-Image-Video-Generator（⭐ 2228）
+   Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right i
+   https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
