@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:03:23.904Z",
+  "generatedAt": "2026-12-23T03:29:50.887Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
       "language": "Python",
-      "stars": 38784,
+      "stars": 40392,
       "points": 0,
-      "comments": 2345,
+      "comments": 2440,
       "publishedAt": "2026-12-15T00:03:35Z",
       "tags": [
         "Agent / 自动化",
@@ -30,9 +30,9 @@
       "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "url": "https://github.com/lymvista/DeskDive",
       "language": "Rust",
-      "stars": 5028,
+      "stars": 5518,
       "points": 0,
-      "comments": 49,
+      "comments": 54,
       "publishedAt": "2026-12-15T09:45:49Z",
       "tags": [
         "Agent / 自动化",
@@ -44,12 +44,12 @@
       "id": "gh-1502548912",
       "source": "GitHub",
       "title": "Bndrwe/bob",
-      "summary": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
       "language": "Python",
-      "stars": 2861,
+      "stars": 3096,
       "points": 0,
-      "comments": 60,
+      "comments": 46,
       "publishedAt": "2026-12-18T20:56:48Z",
       "tags": [
         "Agent / 自动化",
@@ -64,9 +64,9 @@
       "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "url": "https://github.com/SirilLM/siri-llm",
       "language": "JavaScript",
-      "stars": 2531,
+      "stars": 2638,
       "points": 0,
-      "comments": 25,
+      "comments": 28,
       "publishedAt": "2026-12-16T14:01:50Z",
       "tags": [
         "模型 / 推理加速"
@@ -80,7 +80,7 @@
       "summary": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
       "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
       "language": "Python",
-      "stars": 2228,
+      "stars": 2237,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-17T18:51:24Z",
@@ -96,9 +96,9 @@
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "url": "https://github.com/nexu-io/opentv",
       "language": "TypeScript",
-      "stars": 2032,
+      "stars": 2232,
       "points": 0,
-      "comments": 37,
+      "comments": 54,
       "publishedAt": "2026-12-14T16:35:31Z",
       "tags": [
         "Agent / 自动化",
@@ -113,10 +113,43 @@
       "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
       "url": "https://github.com/TiElixir/blender-anything",
       "language": "Python",
-      "stars": 1871,
+      "stars": 1996,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-16T12:56:18Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1495995018",
+      "source": "GitHub",
+      "title": "IA-pour-adultes/ai-best-video-tool",
+      "summary": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "language": "Multi",
+      "stars": 1938,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-12-14T07:54:36Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1503702522",
+      "source": "GitHub",
+      "title": "Sudhendra/pretrain-index",
+      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "language": "TypeScript",
+      "stars": 1735,
+      "points": 0,
+      "comments": 3,
+      "publishedAt": "2026-12-19T21:14:14Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
@@ -130,7 +163,7 @@
       "summary": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
       "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
       "language": "Multi",
-      "stars": 1783,
+      "stars": 1723,
       "points": 0,
       "comments": 1,
       "publishedAt": "2026-12-15T16:38:48Z",
@@ -146,29 +179,12 @@
       "summary": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
       "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
       "language": "Multi",
-      "stars": 1744,
+      "stars": 1673,
       "points": 0,
       "comments": 2,
       "publishedAt": "2026-12-15T16:19:47Z",
       "tags": [
         "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1503702522",
-      "source": "GitHub",
-      "title": "Sudhendra/pretrain-index",
-      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "url": "https://github.com/Sudhendra/pretrain-index",
-      "language": "TypeScript",
-      "stars": 1679,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-19T21:14:14Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -179,7 +195,7 @@
       "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
       "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
       "language": "Multi",
-      "stars": 1449,
+      "stars": 1447,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-18T16:12:00Z",
@@ -189,16 +205,32 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1494579297",
+      "id": "gh-1498891528",
       "source": "GitHub",
-      "title": "cayden970207/nb3-pixel-character-craft",
-      "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "language": "Python",
-      "stars": 1370,
+      "title": "yushu-ing/MacOverseas",
+      "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "language": "Swift",
+      "stars": 1376,
+      "points": 0,
+      "comments": 4,
+      "publishedAt": "2026-12-16T07:40:07Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1500150563",
+      "source": "GitHub",
+      "title": "web-casa/divemakeup",
+      "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "url": "https://github.com/web-casa/divemakeup",
+      "language": "Go",
+      "stars": 1350,
       "points": 0,
       "comments": 3,
-      "publishedAt": "2026-12-13T03:00:55Z",
+      "publishedAt": "2026-12-17T04:27:51Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
@@ -212,42 +244,10 @@
       "summary": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
       "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
       "language": "Python",
-      "stars": 1304,
+      "stars": 1302,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-17T18:20:29Z",
-      "tags": [
-        "前沿开源"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1498891528",
-      "source": "GitHub",
-      "title": "yushu-ing/MacOverseas",
-      "summary": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "language": "Swift",
-      "stars": 1302,
-      "points": 0,
-      "comments": 4,
-      "publishedAt": "2026-12-16T07:40:07Z",
-      "tags": [
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1501052455",
-      "source": "GitHub",
-      "title": "arkanapatrick/AI-Waifu-Generator",
-      "summary": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
-      "language": "Python",
-      "stars": 1298,
-      "points": 0,
-      "comments": 0,
-      "publishedAt": "2026-12-17T18:14:39Z",
       "tags": [
         "前沿开源"
       ],
