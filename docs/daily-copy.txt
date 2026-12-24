@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-23）
+🔥 海外 AI 一手信息差日报（2026-12-24）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】walidboulanouar/freefall（⭐ 40392）
+1. 【Agent / 自动化】walidboulanouar/freefall（⭐ 41798）
    The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w
    https://github.com/walidboulanouar/freefall
 
-2. 【Agent / 自动化】lymvista/DeskDive（⭐ 5518）
-   Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek /
+2. 【Agent / 自动化】lymvista/DeskDive（⭐ 5901）
+   Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeo
    https://github.com/lymvista/DeskDive
 
-3. 【Agent / 自动化】Bndrwe/bob（⭐ 3096）
+3. 【Agent / 自动化】Bndrwe/bob（⭐ 3545）
    A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
    https://github.com/Bndrwe/bob
 
-4. 【模型 / 推理加速】SirilLM/siri-llm（⭐ 2638）
+4. 【模型 / 推理加速】SirilLM/siri-llm（⭐ 2712）
    Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
    https://github.com/SirilLM/siri-llm
 
-5. 【模型 / 推理加速】julianpatrick73/Anime-AI-Image-Video-Generator（⭐ 2237）
-   Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right i
-   https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator
+5. 【Agent / 自动化】TiElixir/blender-anything（⭐ 2099）
+   Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels
+   https://github.com/TiElixir/blender-anything
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
