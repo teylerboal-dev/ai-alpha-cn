@@ -4,30 +4,24 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Fri, 25 Dec 2026 03:17:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:14:57 GMT</lastBuildDate>
+    <item>
+      <title>[GitHub] yetone/alma</title>
+      <link>https://github.com/yetone/alma</link>
+      <description>Agent / 自动化 · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android</description>
+      <pubDate>Thu, 24 Dec 2026 12:09:19 GMT</pubDate>
+    </item>
     <item>
       <title>[GitHub] Bndrwe/bob</title>
       <link>https://github.com/Bndrwe/bob</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.</description>
+      <description>Agent / 自动化 / MCP / 协议生态 · A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.</description>
       <pubDate>Fri, 18 Dec 2026 20:56:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] SirilLM/siri-llm</title>
-      <link>https://github.com/SirilLM/siri-llm</link>
-      <description>模型 / 推理加速 · Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型</description>
-      <pubDate>Wed, 16 Dec 2026 14:01:50 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] PycKamil/skyfall</title>
       <link>https://github.com/PycKamil/skyfall</link>
       <description>Agent / 自动化 · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.</description>
       <pubDate>Sat, 19 Dec 2026 22:45:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] TiElixir/blender-anything</title>
-      <link>https://github.com/TiElixir/blender-anything</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.</description>
-      <pubDate>Wed, 16 Dec 2026 12:56:18 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] cvhris144/uncensored-ai-photo-video-generators</title>
@@ -42,22 +36,10 @@
       <pubDate>Thu, 17 Dec 2026 18:51:24 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] yetone/alma</title>
-      <link>https://github.com/yetone/alma</link>
-      <description>Agent / 自动化 · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android</description>
-      <pubDate>Thu, 24 Dec 2026 12:09:19 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] Sudhendra/pretrain-index</title>
       <link>https://github.com/Sudhendra/pretrain-index</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP</description>
       <pubDate>Sat, 19 Dec 2026 21:14:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] yushu-ing/MacOverseas</title>
-      <link>https://github.com/yushu-ing/MacOverseas</link>
-      <description>模型 / 推理加速 · 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps &amp; iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)</description>
-      <pubDate>Wed, 16 Dec 2026 07:40:07 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] web-casa/divemakeup</title>
@@ -66,34 +48,52 @@
       <pubDate>Thu, 17 Dec 2026 04:27:51 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] MiG-NJU/MiniSkydive</title>
-      <link>https://github.com/MiG-NJU/MiniSkydive</link>
-      <description>Agent / 自动化 · ✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</description>
-      <pubDate>Wed, 16 Dec 2026 06:32:18 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] khang99kl/ai-pentest</title>
       <link>https://github.com/khang99kl/ai-pentest</link>
       <description>前沿开源 · AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。</description>
       <pubDate>Tue, 22 Dec 2026 00:14:01 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] xzx34/PaperDraw</title>
-      <link>https://github.com/xzx34/PaperDraw</link>
-      <description>Agent / 自动化 / AI 编程工具 · PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex</description>
-      <pubDate>Wed, 16 Dec 2026 21:50:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] xuliang2024/lowb</title>
-      <link>https://github.com/xuliang2024/lowb</link>
-      <description>Agent / 自动化 / AI 编程工具 · AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription &amp; API relay price comparison tracker.</description>
-      <pubDate>Wed, 16 Dec 2026 14:46:24 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] qybaihe/skyphone</title>
       <link>https://github.com/qybaihe/skyphone</link>
       <description>Agent / 自动化 / MCP / 协议生态 · Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.</description>
       <pubDate>Sun, 20 Dec 2026 16:38:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] erlansandi76/AI-Futa-Manhwa-Generator</title>
+      <link>https://github.com/erlansandi76/AI-Futa-Manhwa-Generator</link>
+      <description>前沿开源 · Uncensored AI futa &amp; manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn</description>
+      <pubDate>Thu, 17 Dec 2026 18:20:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] thom-heinrich/piratecontextprotocol</title>
+      <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.</description>
+      <pubDate>Sun, 20 Dec 2026 12:23:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] arkanapatrick/AI-Waifu-Generator</title>
+      <link>https://github.com/arkanapatrick/AI-Waifu-Generator</link>
+      <description>前沿开源 · AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss</description>
+      <pubDate>Thu, 17 Dec 2026 18:14:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] erfanzar/inferrax</title>
+      <link>https://github.com/erfanzar/inferrax</link>
+      <description>模型 / 推理加速 · Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM</description>
+      <pubDate>Tue, 22 Dec 2026 23:17:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] jd-opensource/AnyDive</title>
+      <link>https://github.com/jd-opensource/AnyDive</link>
+      <description>Agent / 自动化 · A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.</description>
+      <pubDate>Thu, 17 Dec 2026 05:47:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] ConnorAILaurent/PawMuse</title>
+      <link>https://github.com/ConnorAILaurent/PawMuse</link>
+      <description>Agent / 自动化 / 出海 / 变现机会 · 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows &amp; Web</description>
+      <pubDate>Tue, 22 Dec 2026 08:07:57 GMT</pubDate>
     </item>
   </channel>
 </rss>

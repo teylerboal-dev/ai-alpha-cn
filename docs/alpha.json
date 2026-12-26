@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:17:37.834Z",
+  "generatedAt": "2026-12-26T03:14:57.076Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -7,35 +7,35 @@
   },
   "items": [
     {
-      "id": "gh-1502548912",
+      "id": "gh-1510069953",
       "source": "GitHub",
-      "title": "Bndrwe/bob",
-      "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-      "url": "https://github.com/Bndrwe/bob",
-      "language": "Python",
-      "stars": 3873,
+      "title": "yetone/alma",
+      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma",
+      "language": "Go",
+      "stars": 5101,
       "points": 0,
-      "comments": 45,
-      "publishedAt": "2026-12-18T20:56:48Z",
+      "comments": 213,
+      "publishedAt": "2026-12-24T12:09:19Z",
       "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
+        "Agent / 自动化"
       ],
       "alphaScore": 100
     },
     {
-      "id": "gh-1499319429",
+      "id": "gh-1502548912",
       "source": "GitHub",
-      "title": "SirilLM/siri-llm",
-      "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "url": "https://github.com/SirilLM/siri-llm",
-      "language": "JavaScript",
-      "stars": 2762,
+      "title": "Bndrwe/bob",
+      "summary": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "language": "Python",
+      "stars": 4113,
       "points": 0,
-      "comments": 29,
-      "publishedAt": "2026-12-16T14:01:50Z",
+      "comments": 44,
+      "publishedAt": "2026-12-18T20:56:48Z",
       "tags": [
-        "模型 / 推理加速"
+        "Agent / 自动化",
+        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -46,29 +46,12 @@
       "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "url": "https://github.com/PycKamil/skyfall",
       "language": "Swift",
-      "stars": 2687,
+      "stars": 2941,
       "points": 0,
-      "comments": 46,
+      "comments": 51,
       "publishedAt": "2026-12-19T22:45:06Z",
       "tags": [
         "Agent / 自动化"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1499238862",
-      "source": "GitHub",
-      "title": "TiElixir/blender-anything",
-      "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "language": "Python",
-      "stars": 2205,
-      "points": 0,
-      "comments": 2,
-      "publishedAt": "2026-12-16T12:56:18Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -79,7 +62,7 @@
       "summary": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
       "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
       "language": "Multi",
-      "stars": 2101,
+      "stars": 2600,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-24T08:25:57Z",
@@ -95,28 +78,12 @@
       "summary": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
       "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
       "language": "Python",
-      "stars": 1929,
+      "stars": 1932,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-17T18:51:24Z",
       "tags": [
         "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1510069953",
-      "source": "GitHub",
-      "title": "yetone/alma",
-      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "url": "https://github.com/yetone/alma",
-      "language": "Go",
-      "stars": 1863,
-      "points": 0,
-      "comments": 23,
-      "publishedAt": "2026-12-24T12:09:19Z",
-      "tags": [
-        "Agent / 自动化"
       ],
       "alphaScore": 100
     },
@@ -127,29 +94,13 @@
       "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "language": "TypeScript",
-      "stars": 1798,
+      "stars": 1809,
       "points": 0,
-      "comments": 2,
+      "comments": 3,
       "publishedAt": "2026-12-19T21:14:14Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1498891528",
-      "source": "GitHub",
-      "title": "yushu-ing/MacOverseas",
-      "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "language": "Swift",
-      "stars": 1736,
-      "points": 0,
-      "comments": 8,
-      "publishedAt": "2026-12-16T07:40:07Z",
-      "tags": [
-        "模型 / 推理加速"
       ],
       "alphaScore": 100
     },
@@ -160,29 +111,13 @@
       "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
       "url": "https://github.com/web-casa/divemakeup",
       "language": "Go",
-      "stars": 1440,
+      "stars": 1481,
       "points": 0,
-      "comments": 4,
+      "comments": 6,
       "publishedAt": "2026-12-17T04:27:51Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1498824225",
-      "source": "GitHub",
-      "title": "MiG-NJU/MiniSkydive",
-      "summary": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "url": "https://github.com/MiG-NJU/MiniSkydive",
-      "language": "Python",
-      "stars": 1239,
-      "points": 0,
-      "comments": 58,
-      "publishedAt": "2026-12-16T06:32:18Z",
-      "tags": [
-        "Agent / 自动化"
       ],
       "alphaScore": 100
     },
@@ -193,46 +128,12 @@
       "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
       "url": "https://github.com/khang99kl/ai-pentest",
       "language": "Python",
-      "stars": 1173,
+      "stars": 1177,
       "points": 0,
       "comments": 2,
       "publishedAt": "2026-12-22T00:14:01Z",
       "tags": [
         "前沿开源"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1499845223",
-      "source": "GitHub",
-      "title": "xzx34/PaperDraw",
-      "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-      "url": "https://github.com/xzx34/PaperDraw",
-      "language": "Python",
-      "stars": 1165,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-16T21:50:17Z",
-      "tags": [
-        "Agent / 自动化",
-        "AI 编程工具"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1499377149",
-      "source": "GitHub",
-      "title": "xuliang2024/lowb",
-      "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "url": "https://github.com/xuliang2024/lowb",
-      "language": "TypeScript",
-      "stars": 1148,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-12-16T14:46:24Z",
-      "tags": [
-        "Agent / 自动化",
-        "AI 编程工具"
       ],
       "alphaScore": 100
     },
@@ -243,15 +144,113 @@
       "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "url": "https://github.com/qybaihe/skyphone",
       "language": "Rust",
-      "stars": 1096,
+      "stars": 1160,
       "points": 0,
-      "comments": 9,
+      "comments": 11,
       "publishedAt": "2026-12-20T16:38:28Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
       "alphaScore": 100
+    },
+    {
+      "id": "gh-1501058831",
+      "source": "GitHub",
+      "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "summary": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "language": "Python",
+      "stars": 951,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-17T18:20:29Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 98
+    },
+    {
+      "id": "gh-1504335604",
+      "source": "GitHub",
+      "title": "thom-heinrich/piratecontextprotocol",
+      "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "language": "Python",
+      "stars": 949,
+      "points": 0,
+      "comments": 4,
+      "publishedAt": "2026-12-20T12:23:43Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 98
+    },
+    {
+      "id": "gh-1501052455",
+      "source": "GitHub",
+      "title": "arkanapatrick/AI-Waifu-Generator",
+      "summary": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "language": "Python",
+      "stars": 949,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-17T18:14:39Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 98
+    },
+    {
+      "id": "gh-1507858237",
+      "source": "GitHub",
+      "title": "erfanzar/inferrax",
+      "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "url": "https://github.com/erfanzar/inferrax",
+      "language": "Rust",
+      "stars": 802,
+      "points": 0,
+      "comments": 15,
+      "publishedAt": "2026-12-22T23:17:36Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 96
+    },
+    {
+      "id": "gh-1500215143",
+      "source": "GitHub",
+      "title": "jd-opensource/AnyDive",
+      "summary": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "language": "JavaScript",
+      "stars": 788,
+      "points": 0,
+      "comments": 6,
+      "publishedAt": "2026-12-17T05:47:05Z",
+      "tags": [
+        "Agent / 自动化"
+      ],
+      "alphaScore": 95
+    },
+    {
+      "id": "gh-1506789433",
+      "source": "GitHub",
+      "title": "ConnorAILaurent/PawMuse",
+      "summary": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "url": "https://github.com/ConnorAILaurent/PawMuse",
+      "language": "Multi",
+      "stars": 770,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-22T08:07:57Z",
+      "tags": [
+        "Agent / 自动化",
+        "出海 / 变现机会"
+      ],
+      "alphaScore": 95
     }
   ]
 }

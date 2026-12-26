@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-25）
+🔥 海外 AI 一手信息差日报（2026-12-26）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】Bndrwe/bob（⭐ 3873）
-   A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.
+1. 【Agent / 自动化】yetone/alma（⭐ 5101）
+   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+   https://github.com/yetone/alma
+
+2. 【Agent / 自动化】Bndrwe/bob（⭐ 4113）
+   A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.
    https://github.com/Bndrwe/bob
 
-2. 【模型 / 推理加速】SirilLM/siri-llm（⭐ 2762）
-   Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
-   https://github.com/SirilLM/siri-llm
-
-3. 【Agent / 自动化】PycKamil/skyfall（⭐ 2687）
+3. 【Agent / 自动化】PycKamil/skyfall（⭐ 2941）
    A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and prop
    https://github.com/PycKamil/skyfall
 
-4. 【Agent / 自动化】TiElixir/blender-anything（⭐ 2205）
-   Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels
-   https://github.com/TiElixir/blender-anything
-
-5. 【前沿开源】cvhris144/uncensored-ai-photo-video-generators（⭐ 2101）
+4. 【前沿开源】cvhris144/uncensored-ai-photo-video-generators（⭐ 2600）
    Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best
    https://github.com/cvhris144/uncensored-ai-photo-video-generators
+
+5. 【模型 / 推理加速】julianpatrick73/Anime-AI-Image-Video-Generator（⭐ 1932）
+   Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right i
+   https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
