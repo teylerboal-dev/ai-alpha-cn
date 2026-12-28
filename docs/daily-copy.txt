@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-27）
+🔥 海外 AI 一手信息差日报（2026-12-28）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】yetone/alma（⭐ 6192）
+1. 【Agent / 自动化】yetone/alma（⭐ 7054）
    AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
    https://github.com/yetone/alma
 
-2. 【Agent / 自动化】Bndrwe/bob（⭐ 4285）
-   A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.
-   https://github.com/Bndrwe/bob
-
-3. 【Agent / 自动化】PycKamil/skyfall（⭐ 3081）
-   A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and prop
-   https://github.com/PycKamil/skyfall
-
-4. 【MCP / 协议生态】context-dot-dev/blood-browser（⭐ 2168）
+2. 【MCP / 协议生态】context-dot-dev/blood-browser（⭐ 3381）
    A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium
    https://github.com/context-dot-dev/blood-browser
 
-5. 【前沿开源】arezoumarita2-spec/ai-image-video-generators-no-filter（⭐ 2150）
+3. 【Agent / 自动化】PycKamil/skyfall（⭐ 3169）
+   A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and prop
+   https://github.com/PycKamil/skyfall
+
+4. 【前沿开源】arezoumarita2-spec/ai-image-video-generators-no-filter（⭐ 3015）
    Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read 
    https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter
+
+5. 【前沿开源】User-fpj/-NSFW-AI-Image-Video-Generator（⭐ 2614）
+    2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Expl
+   https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/

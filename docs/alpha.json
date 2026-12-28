@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:43:32.729Z",
+  "generatedAt": "2026-12-28T03:05:12.572Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,43 +13,10 @@
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
       "language": "Go",
-      "stars": 6192,
+      "stars": 7054,
       "points": 0,
-      "comments": 292,
+      "comments": 590,
       "publishedAt": "2026-12-24T12:09:19Z",
-      "tags": [
-        "Agent / 自动化"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1502548912",
-      "source": "GitHub",
-      "title": "Bndrwe/bob",
-      "summary": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-      "url": "https://github.com/Bndrwe/bob",
-      "language": "Python",
-      "stars": 4285,
-      "points": 0,
-      "comments": 74,
-      "publishedAt": "2026-12-18T20:56:48Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1503764845",
-      "source": "GitHub",
-      "title": "PycKamil/skyfall",
-      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "url": "https://github.com/PycKamil/skyfall",
-      "language": "Swift",
-      "stars": 3081,
-      "points": 0,
-      "comments": 45,
-      "publishedAt": "2026-12-19T22:45:06Z",
       "tags": [
         "Agent / 自动化"
       ],
@@ -62,12 +29,28 @@
       "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "language": "JavaScript",
-      "stars": 2168,
+      "stars": 3381,
       "points": 0,
-      "comments": 152,
+      "comments": 173,
       "publishedAt": "2026-12-25T22:36:33Z",
       "tags": [
         "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1503764845",
+      "source": "GitHub",
+      "title": "PycKamil/skyfall",
+      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "url": "https://github.com/PycKamil/skyfall",
+      "language": "Swift",
+      "stars": 3169,
+      "points": 0,
+      "comments": 46,
+      "publishedAt": "2026-12-19T22:45:06Z",
+      "tags": [
+        "Agent / 自动化"
       ],
       "alphaScore": 100
     },
@@ -78,12 +61,45 @@
       "summary": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
       "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
       "language": "Multi",
-      "stars": 2150,
+      "stars": 3015,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-24T08:52:02Z",
       "tags": [
         "前沿开源"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1512882431",
+      "source": "GitHub",
+      "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "summary": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "language": "Multi",
+      "stars": 2614,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-12-26T18:25:56Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1504236714",
+      "source": "GitHub",
+      "title": "superdesk-one/superdesk",
+      "summary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+      "url": "https://github.com/superdesk-one/superdesk",
+      "language": "Multi",
+      "stars": 2051,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-20T10:29:22Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
       ],
       "alphaScore": 100
     },
@@ -94,9 +110,9 @@
       "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "language": "TypeScript",
-      "stars": 1818,
+      "stars": 1825,
       "points": 0,
-      "comments": 2,
+      "comments": 1,
       "publishedAt": "2026-12-19T21:14:14Z",
       "tags": [
         "Agent / 自动化",
@@ -111,9 +127,9 @@
       "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
       "url": "https://github.com/pingdotgg/t3os",
       "language": "Python",
-      "stars": 1362,
+      "stars": 1642,
       "points": 0,
-      "comments": 25,
+      "comments": 81,
       "publishedAt": "2026-12-21T09:14:37Z",
       "tags": [
         "Agent / 自动化",
@@ -128,9 +144,9 @@
       "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "url": "https://github.com/qybaihe/skyphone",
       "language": "Rust",
-      "stars": 1230,
+      "stars": 1286,
       "points": 0,
-      "comments": 12,
+      "comments": 20,
       "publishedAt": "2026-12-20T16:38:28Z",
       "tags": [
         "Agent / 自动化",
@@ -145,26 +161,10 @@
       "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
       "url": "https://github.com/khang99kl/ai-pentest",
       "language": "Python",
-      "stars": 1194,
+      "stars": 1245,
       "points": 0,
       "comments": 2,
       "publishedAt": "2026-12-22T00:14:01Z",
-      "tags": [
-        "前沿开源"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1512882431",
-      "source": "GitHub",
-      "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
-      "summary": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "language": "Multi",
-      "stars": 1122,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-26T18:25:56Z",
       "tags": [
         "前沿开源"
       ],
@@ -177,9 +177,9 @@
       "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "language": "Python",
-      "stars": 1095,
+      "stars": 1199,
       "points": 0,
-      "comments": 4,
+      "comments": 5,
       "publishedAt": "2026-12-20T12:23:43Z",
       "tags": [
         "Agent / 自动化",
@@ -194,47 +194,14 @@
       "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
       "url": "https://github.com/erfanzar/inferrax",
       "language": "Rust",
-      "stars": 859,
+      "stars": 966,
       "points": 0,
-      "comments": 19,
+      "comments": 20,
       "publishedAt": "2026-12-22T23:17:36Z",
       "tags": [
         "模型 / 推理加速"
       ],
-      "alphaScore": 97
-    },
-    {
-      "id": "gh-1506789433",
-      "source": "GitHub",
-      "title": "ConnorAILaurent/PawMuse",
-      "summary": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
-      "url": "https://github.com/ConnorAILaurent/PawMuse",
-      "language": "Multi",
-      "stars": 801,
-      "points": 0,
-      "comments": 0,
-      "publishedAt": "2026-12-22T08:07:57Z",
-      "tags": [
-        "Agent / 自动化",
-        "出海 / 变现机会"
-      ],
-      "alphaScore": 96
-    },
-    {
-      "id": "gh-1501384245",
-      "source": "GitHub",
-      "title": "JoasASantos/artex-arsenal-kit",
-      "summary": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-      "language": "Python",
-      "stars": 779,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-18T00:46:49Z",
-      "tags": [
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 95
+      "alphaScore": 98
     },
     {
       "id": "gh-1507851362",
@@ -243,13 +210,46 @@
       "summary": "Skills for coding agents",
       "url": "https://github.com/gwevans/skills",
       "language": "Multi",
-      "stars": 705,
+      "stars": 792,
       "points": 0,
       "comments": 3,
       "publishedAt": "2026-12-22T23:08:52Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
+      ],
+      "alphaScore": 95
+    },
+    {
+      "id": "gh-1507809973",
+      "source": "GitHub",
+      "title": "context-dot-dev/slopsans",
+      "summary": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "url": "https://github.com/context-dot-dev/slopsans",
+      "language": "Python",
+      "stars": 719,
+      "points": 0,
+      "comments": 5,
+      "publishedAt": "2026-12-22T22:20:32Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 94
+    },
+    {
+      "id": "gh-1509303712",
+      "source": "GitHub",
+      "title": "zeeekh35k/deepseek-pojia",
+      "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "language": "Python",
+      "stars": 715,
+      "points": 0,
+      "comments": 2,
+      "publishedAt": "2026-12-23T22:15:33Z",
+      "tags": [
+        "MCP / 协议生态",
+        "模型 / 推理加速"
       ],
       "alphaScore": 94
     }
