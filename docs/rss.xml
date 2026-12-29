@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Mon, 28 Dec 2026 03:05:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:48:05 GMT</lastBuildDate>
     <item>
       <title>[GitHub] yetone/alma</title>
       <link>https://github.com/yetone/alma</link>
@@ -16,18 +16,6 @@
       <link>https://github.com/context-dot-dev/blood-browser</link>
       <description>MCP / 协议生态 · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file</description>
       <pubDate>Fri, 25 Dec 2026 22:36:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] PycKamil/skyfall</title>
-      <link>https://github.com/PycKamil/skyfall</link>
-      <description>Agent / 自动化 · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.</description>
-      <pubDate>Sat, 19 Dec 2026 22:45:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] arezoumarita2-spec/ai-image-video-generators-no-filter</title>
-      <link>https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter</link>
-      <description>前沿开源 · Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com</description>
-      <pubDate>Thu, 24 Dec 2026 08:52:02 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] User-fpj/-NSFW-AI-Image-Video-Generator</title>
@@ -42,12 +30,6 @@
       <pubDate>Sun, 20 Dec 2026 10:29:22 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] Sudhendra/pretrain-index</title>
-      <link>https://github.com/Sudhendra/pretrain-index</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP</description>
-      <pubDate>Sat, 19 Dec 2026 21:14:14 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] pingdotgg/t3os</title>
       <link>https://github.com/pingdotgg/t3os</link>
       <description>Agent / 自动化 / AI 编程工具 · An OS for your agents. Pretty sloppy. Early alpha. Be careful.</description>
@@ -60,22 +42,34 @@
       <pubDate>Sun, 20 Dec 2026 16:38:28 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] khang99kl/ai-pentest</title>
-      <link>https://github.com/khang99kl/ai-pentest</link>
-      <description>前沿开源 · AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。</description>
-      <pubDate>Tue, 22 Dec 2026 00:14:01 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] thom-heinrich/piratecontextprotocol</title>
       <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
       <description>Agent / 自动化 / MCP / 协议生态 · A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.</description>
       <pubDate>Sun, 20 Dec 2026 12:23:43 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] khang99kl/ai-pentest</title>
+      <link>https://github.com/khang99kl/ai-pentest</link>
+      <description>前沿开源 · ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。</description>
+      <pubDate>Tue, 22 Dec 2026 00:14:01 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] erfanzar/inferrax</title>
       <link>https://github.com/erfanzar/inferrax</link>
       <description>模型 / 推理加速 · Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM</description>
       <pubDate>Tue, 22 Dec 2026 23:17:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] AgentlyLabs/OpenFactory</title>
+      <link>https://github.com/AgentlyLabs/OpenFactory</link>
+      <description>Agent / 自动化 / AI 编程工具 · The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.</description>
+      <pubDate>Thu, 24 Dec 2026 15:28:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] zeeekh35k/deepseek-pojia</title>
+      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
+      <description>MCP / 协议生态 / 模型 / 推理加速 · deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。</description>
+      <pubDate>Wed, 23 Dec 2026 22:15:33 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] gwevans/skills</title>
@@ -90,10 +84,16 @@
       <pubDate>Tue, 22 Dec 2026 22:20:32 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] zeeekh35k/deepseek-pojia</title>
-      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
-      <description>MCP / 协议生态 / 模型 / 推理加速 · deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。</description>
-      <pubDate>Wed, 23 Dec 2026 22:15:33 GMT</pubDate>
+      <title>[GitHub] oy-ai/konyok</title>
+      <link>https://github.com/oy-ai/konyok</link>
+      <description>模型 / 推理加速 · Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.</description>
+      <pubDate>Tue, 22 Dec 2026 11:17:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] sherwinvishesh/bungee</title>
+      <link>https://github.com/sherwinvishesh/bungee</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.</description>
+      <pubDate>Wed, 23 Dec 2026 04:07:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
