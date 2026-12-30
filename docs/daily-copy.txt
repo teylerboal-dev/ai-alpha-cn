@@ -1,25 +1,25 @@
-🔥 海外 AI 一手信息差日报（2026-12-29）
+🔥 海外 AI 一手信息差日报（2026-12-30）
 
 今天英文技术圈最值得抄作业的 5 个新动态：
 
-1. 【Agent / 自动化】yetone/alma（⭐ 7783）
+1. 【Agent / 自动化】yetone/alma（⭐ 8089）
    AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
    https://github.com/yetone/alma
 
-2. 【MCP / 协议生态】context-dot-dev/blood-browser（⭐ 4384）
+2. 【MCP / 协议生态】context-dot-dev/blood-browser（⭐ 5009）
    A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium
    https://github.com/context-dot-dev/blood-browser
 
-3. 【前沿开源】User-fpj/-NSFW-AI-Image-Video-Generator（⭐ 2853）
-    2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Expl
-   https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator
+3. 【Agent / 自动化】andrew-babo/gflow4ai（⭐ 2089）
+   GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST age
+   https://github.com/andrew-babo/gflow4ai
 
-4. 【Agent / 自动化】superdesk-one/superdesk（⭐ 2049）
-   AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Tele
-   https://github.com/superdesk-one/superdesk
-
-5. 【Agent / 自动化】pingdotgg/t3os（⭐ 1778）
+4. 【Agent / 自动化】pingdotgg/t3os（⭐ 1854）
    An OS for your agents. Pretty sloppy. Early alpha. Be careful.
    https://github.com/pingdotgg/t3os
+
+5. 【前沿开源】khang99kl/ai-pentest（⭐ 1307）
+   ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 H
+   https://github.com/khang99kl/ai-pentest
 
 完整实时榜单 & RSS 订阅：https://teylerboal-dev.github.io/ai-alpha-cn/
