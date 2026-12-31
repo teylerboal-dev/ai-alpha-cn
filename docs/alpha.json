@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:59.701Z",
+  "generatedAt": "2026-12-31T03:47:52.631Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
       "language": "Go",
-      "stars": 8089,
+      "stars": 8311,
       "points": 0,
-      "comments": 1117,
+      "comments": 1277,
       "publishedAt": "2026-12-24T12:09:19Z",
       "tags": [
         "Agent / 自动化"
@@ -29,11 +29,28 @@
       "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "language": "JavaScript",
-      "stars": 5009,
+      "stars": 5577,
       "points": 0,
-      "comments": 468,
+      "comments": 440,
       "publishedAt": "2026-12-25T22:36:33Z",
       "tags": [
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1518415022",
+      "source": "GitHub",
+      "title": "DeadInternetStudios/wet-pixels",
+      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "language": "Python",
+      "stars": 2345,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-30T17:21:59Z",
+      "tags": [
+        "Agent / 自动化",
         "MCP / 协议生态"
       ],
       "alphaScore": 100
@@ -45,46 +62,13 @@
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "language": "TypeScript",
-      "stars": 2089,
+      "stars": 2128,
       "points": 0,
-      "comments": 0,
+      "comments": 1,
       "publishedAt": "2026-12-29T09:47:29Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1505398900",
-      "source": "GitHub",
-      "title": "pingdotgg/t3os",
-      "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-      "url": "https://github.com/pingdotgg/t3os",
-      "language": "Python",
-      "stars": 1854,
-      "points": 0,
-      "comments": 45,
-      "publishedAt": "2026-12-21T09:14:37Z",
-      "tags": [
-        "Agent / 自动化",
-        "AI 编程工具"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1506359328",
-      "source": "GitHub",
-      "title": "khang99kl/ai-pentest",
-      "summary": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
-      "url": "https://github.com/khang99kl/ai-pentest",
-      "language": "Python",
-      "stars": 1307,
-      "points": 0,
-      "comments": 2,
-      "publishedAt": "2026-12-22T00:14:01Z",
-      "tags": [
-        "前沿开源"
       ],
       "alphaScore": 100
     },
@@ -95,7 +79,7 @@
       "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "language": "JavaScript",
-      "stars": 1201,
+      "stars": 1369,
       "points": 0,
       "comments": 1,
       "publishedAt": "2026-12-24T15:28:49Z",
@@ -106,36 +90,52 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1507858237",
-      "source": "GitHub",
-      "title": "erfanzar/inferrax",
-      "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "url": "https://github.com/erfanzar/inferrax",
-      "language": "Rust",
-      "stars": 1108,
-      "points": 0,
-      "comments": 31,
-      "publishedAt": "2026-12-22T23:17:36Z",
-      "tags": [
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
       "id": "gh-1511521243",
       "source": "GitHub",
       "title": "AliSharjeell/BUADive",
       "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "url": "https://github.com/AliSharjeell/BUADive",
       "language": "Rust",
-      "stars": 1031,
+      "stars": 1322,
       "points": 0,
-      "comments": 22,
+      "comments": 29,
       "publishedAt": "2026-12-25T15:26:17Z",
       "tags": [
         "Agent / 自动化"
       ],
-      "alphaScore": 99
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1506359328",
+      "source": "GitHub",
+      "title": "khang99kl/ai-pentest",
+      "summary": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "language": "Python",
+      "stars": 1306,
+      "points": 0,
+      "comments": 2,
+      "publishedAt": "2026-12-22T00:14:01Z",
+      "tags": [
+        "前沿开源"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1507858237",
+      "source": "GitHub",
+      "title": "erfanzar/inferrax",
+      "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "url": "https://github.com/erfanzar/inferrax",
+      "language": "Rust",
+      "stars": 1140,
+      "points": 0,
+      "comments": 34,
+      "publishedAt": "2026-12-22T23:17:36Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 100
     },
     {
       "id": "gh-1507851362",
@@ -144,7 +144,7 @@
       "summary": "Skills for coding agents",
       "url": "https://github.com/gwevans/skills",
       "language": "Multi",
-      "stars": 971,
+      "stars": 1023,
       "points": 0,
       "comments": 3,
       "publishedAt": "2026-12-22T23:08:52Z",
@@ -152,7 +152,24 @@
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 98
+      "alphaScore": 99
+    },
+    {
+      "id": "gh-1506941140",
+      "source": "GitHub",
+      "title": "realMatthewhsu/folkbench-mcp",
+      "summary": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+      "language": "TypeScript",
+      "stars": 1018,
+      "points": 0,
+      "comments": 3,
+      "publishedAt": "2026-12-22T10:16:06Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 99
     },
     {
       "id": "gh-1509303712",
@@ -161,7 +178,7 @@
       "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "language": "Python",
-      "stars": 964,
+      "stars": 969,
       "points": 0,
       "comments": 2,
       "publishedAt": "2026-12-23T22:15:33Z",
@@ -172,35 +189,35 @@
       "alphaScore": 98
     },
     {
-      "id": "gh-1506941140",
+      "id": "gh-1515697284",
       "source": "GitHub",
-      "title": "realMatthewhsu/folkbench-mcp",
-      "summary": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
-      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-      "language": "TypeScript",
-      "stars": 876,
+      "title": "colombo-77/Trapman",
+      "summary": "Endless honeypot maze for AI attack agents",
+      "url": "https://github.com/colombo-77/Trapman",
+      "language": "JavaScript",
+      "stars": 896,
       "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-22T10:16:06Z",
+      "comments": 9,
+      "publishedAt": "2026-12-28T20:59:58Z",
       "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
+        "Agent / 自动化"
       ],
       "alphaScore": 97
     },
     {
-      "id": "gh-1507014771",
+      "id": "gh-1508093190",
       "source": "GitHub",
-      "title": "oy-ai/konyok",
-      "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
-      "url": "https://github.com/oy-ai/konyok",
-      "language": "Rust",
-      "stars": 805,
+      "title": "sherwinvishesh/bungee",
+      "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "language": "TypeScript",
+      "stars": 855,
       "points": 0,
       "comments": 1,
-      "publishedAt": "2026-12-22T11:17:45Z",
+      "publishedAt": "2026-12-23T04:07:08Z",
       "tags": [
-        "模型 / 推理加速"
+        "Agent / 自动化",
+        "MCP / 协议生态"
       ],
       "alphaScore": 96
     },
@@ -211,7 +228,7 @@
       "summary": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
       "url": "https://github.com/context-dot-dev/slopsans",
       "language": "Python",
-      "stars": 803,
+      "stars": 816,
       "points": 0,
       "comments": 5,
       "publishedAt": "2026-12-22T22:20:32Z",
@@ -221,38 +238,20 @@
       "alphaScore": 96
     },
     {
-      "id": "gh-1508093190",
+      "id": "gh-1507014771",
       "source": "GitHub",
-      "title": "sherwinvishesh/bungee",
-      "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "url": "https://github.com/sherwinvishesh/bungee",
-      "language": "TypeScript",
-      "stars": 712,
+      "title": "oy-ai/konyok",
+      "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+      "url": "https://github.com/oy-ai/konyok",
+      "language": "Rust",
+      "stars": 815,
       "points": 0,
-      "comments": 0,
-      "publishedAt": "2026-12-23T04:07:08Z",
+      "comments": 1,
+      "publishedAt": "2026-12-22T11:17:45Z",
       "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
+        "模型 / 推理加速"
       ],
-      "alphaScore": 94
-    },
-    {
-      "id": "gh-1507798467",
-      "source": "GitHub",
-      "title": "OnlyTerp/TerpPilot",
-      "summary": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-      "url": "https://github.com/OnlyTerp/TerpPilot",
-      "language": "Python",
-      "stars": 684,
-      "points": 0,
-      "comments": 48,
-      "publishedAt": "2026-12-22T22:08:04Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 93
+      "alphaScore": 96
     }
   ]
 }
