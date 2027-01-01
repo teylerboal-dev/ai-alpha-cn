@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:47:52.631Z",
+  "generatedAt": "2027-01-01T03:54:43.764Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
       "language": "Go",
-      "stars": 8311,
+      "stars": 8489,
       "points": 0,
-      "comments": 1277,
+      "comments": 1332,
       "publishedAt": "2026-12-24T12:09:19Z",
       "tags": [
         "Agent / 自动化"
@@ -29,9 +29,9 @@
       "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "language": "JavaScript",
-      "stars": 5577,
+      "stars": 5954,
       "points": 0,
-      "comments": 440,
+      "comments": 281,
       "publishedAt": "2026-12-25T22:36:33Z",
       "tags": [
         "MCP / 协议生态"
@@ -45,9 +45,9 @@
       "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "language": "Python",
-      "stars": 2345,
+      "stars": 4063,
       "points": 0,
-      "comments": 0,
+      "comments": 2,
       "publishedAt": "2026-12-30T17:21:59Z",
       "tags": [
         "Agent / 自动化",
@@ -62,9 +62,9 @@
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "language": "TypeScript",
-      "stars": 2128,
+      "stars": 2159,
       "points": 0,
-      "comments": 1,
+      "comments": 2,
       "publishedAt": "2026-12-29T09:47:29Z",
       "tags": [
         "Agent / 自动化",
@@ -79,9 +79,9 @@
       "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "language": "JavaScript",
-      "stars": 1369,
+      "stars": 1520,
       "points": 0,
-      "comments": 1,
+      "comments": 3,
       "publishedAt": "2026-12-24T15:28:49Z",
       "tags": [
         "Agent / 自动化",
@@ -96,9 +96,9 @@
       "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "url": "https://github.com/AliSharjeell/BUADive",
       "language": "Rust",
-      "stars": 1322,
+      "stars": 1458,
       "points": 0,
-      "comments": 29,
+      "comments": 34,
       "publishedAt": "2026-12-25T15:26:17Z",
       "tags": [
         "Agent / 自动化"
@@ -106,68 +106,68 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1506359328",
+      "id": "gh-1515697284",
       "source": "GitHub",
-      "title": "khang99kl/ai-pentest",
-      "summary": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
-      "url": "https://github.com/khang99kl/ai-pentest",
-      "language": "Python",
-      "stars": 1306,
+      "title": "colombo-77/Trapman",
+      "summary": "Endless honeypot maze for AI attack agents",
+      "url": "https://github.com/colombo-77/Trapman",
+      "language": "JavaScript",
+      "stars": 1425,
+      "points": 0,
+      "comments": 16,
+      "publishedAt": "2026-12-28T20:59:58Z",
+      "tags": [
+        "Agent / 自动化"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1514758103",
+      "source": "GitHub",
+      "title": "farrashaykar/not-just-x",
+      "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "language": "JavaScript",
+      "stars": 1176,
       "points": 0,
       "comments": 2,
-      "publishedAt": "2026-12-22T00:14:01Z",
+      "publishedAt": "2026-12-28T07:09:24Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1516759185",
+      "source": "GitHub",
+      "title": "anomalyco/bleed",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "url": "https://github.com/anomalyco/bleed",
+      "language": "Multi",
+      "stars": 1141,
+      "points": 0,
+      "comments": 9,
+      "publishedAt": "2026-12-29T14:47:44Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1519922232",
+      "source": "GitHub",
+      "title": "destacalestari56/wan-motion-review",
+      "summary": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "language": "Multi",
+      "stars": 995,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-31T20:57:16Z",
       "tags": [
         "前沿开源"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1507858237",
-      "source": "GitHub",
-      "title": "erfanzar/inferrax",
-      "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "url": "https://github.com/erfanzar/inferrax",
-      "language": "Rust",
-      "stars": 1140,
-      "points": 0,
-      "comments": 34,
-      "publishedAt": "2026-12-22T23:17:36Z",
-      "tags": [
-        "模型 / 推理加速"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1507851362",
-      "source": "GitHub",
-      "title": "gwevans/skills",
-      "summary": "Skills for coding agents",
-      "url": "https://github.com/gwevans/skills",
-      "language": "Multi",
-      "stars": 1023,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-12-22T23:08:52Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 99
-    },
-    {
-      "id": "gh-1506941140",
-      "source": "GitHub",
-      "title": "realMatthewhsu/folkbench-mcp",
-      "summary": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
-      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-      "language": "TypeScript",
-      "stars": 1018,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-12-22T10:16:06Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
       ],
       "alphaScore": 99
     },
@@ -175,10 +175,10 @@
       "id": "gh-1509303712",
       "source": "GitHub",
       "title": "zeeekh35k/deepseek-pojia",
-      "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "summary": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。",
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "language": "Python",
-      "stars": 969,
+      "stars": 970,
       "points": 0,
       "comments": 2,
       "publishedAt": "2026-12-23T22:15:33Z",
@@ -189,18 +189,18 @@
       "alphaScore": 98
     },
     {
-      "id": "gh-1515697284",
+      "id": "gh-1519913642",
       "source": "GitHub",
-      "title": "colombo-77/Trapman",
-      "summary": "Endless honeypot maze for AI attack agents",
-      "url": "https://github.com/colombo-77/Trapman",
-      "language": "JavaScript",
-      "stars": 896,
+      "title": "indahcajames65/wan-video-cost-comparison",
+      "summary": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "language": "HTML",
+      "stars": 864,
       "points": 0,
-      "comments": 9,
-      "publishedAt": "2026-12-28T20:59:58Z",
+      "comments": 0,
+      "publishedAt": "2026-12-31T20:44:38Z",
       "tags": [
-        "Agent / 自动化"
+        "前沿开源"
       ],
       "alphaScore": 97
     },
@@ -211,47 +211,48 @@
       "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
       "url": "https://github.com/sherwinvishesh/bungee",
       "language": "TypeScript",
-      "stars": 855,
+      "stars": 856,
       "points": 0,
-      "comments": 1,
+      "comments": 0,
       "publishedAt": "2026-12-23T04:07:08Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 96
+      "alphaScore": 97
     },
     {
-      "id": "gh-1507809973",
+      "id": "gh-1509545434",
       "source": "GitHub",
-      "title": "context-dot-dev/slopsans",
-      "summary": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "url": "https://github.com/context-dot-dev/slopsans",
-      "language": "Python",
-      "stars": 816,
+      "title": "lukaizj/prompt-gallery",
+      "summary": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊",
+      "url": "https://github.com/lukaizj/prompt-gallery",
+      "language": "JavaScript",
+      "stars": 688,
       "points": 0,
-      "comments": 5,
-      "publishedAt": "2026-12-22T22:20:32Z",
-      "tags": [
-        "前沿开源"
-      ],
-      "alphaScore": 96
-    },
-    {
-      "id": "gh-1507014771",
-      "source": "GitHub",
-      "title": "oy-ai/konyok",
-      "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
-      "url": "https://github.com/oy-ai/konyok",
-      "language": "Rust",
-      "stars": 815,
-      "points": 0,
-      "comments": 1,
-      "publishedAt": "2026-12-22T11:17:45Z",
+      "comments": 0,
+      "publishedAt": "2026-12-24T03:18:41Z",
       "tags": [
         "模型 / 推理加速"
       ],
-      "alphaScore": 96
+      "alphaScore": 94
+    },
+    {
+      "id": "gh-1510956759",
+      "source": "GitHub",
+      "title": "Motionsites-AI/cinematic-scroll",
+      "summary": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "language": "JavaScript",
+      "stars": 681,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-12-25T04:56:32Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 93
     }
   ]
 }

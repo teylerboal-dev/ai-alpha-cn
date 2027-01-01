@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 03:47:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:54:43 GMT</lastBuildDate>
     <item>
       <title>[GitHub] yetone/alma</title>
       <link>https://github.com/yetone/alma</link>
@@ -42,40 +42,40 @@
       <pubDate>Fri, 25 Dec 2026 15:26:17 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] khang99kl/ai-pentest</title>
-      <link>https://github.com/khang99kl/ai-pentest</link>
-      <description>前沿开源 · ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。</description>
-      <pubDate>Tue, 22 Dec 2026 00:14:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] erfanzar/inferrax</title>
-      <link>https://github.com/erfanzar/inferrax</link>
-      <description>模型 / 推理加速 · Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM</description>
-      <pubDate>Tue, 22 Dec 2026 23:17:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] gwevans/skills</title>
-      <link>https://github.com/gwevans/skills</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Skills for coding agents</description>
-      <pubDate>Tue, 22 Dec 2026 23:08:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] realMatthewhsu/folkbench-mcp</title>
-      <link>https://github.com/realMatthewhsu/folkbench-mcp</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。</description>
-      <pubDate>Tue, 22 Dec 2026 10:16:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] zeeekh35k/deepseek-pojia</title>
-      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
-      <description>MCP / 协议生态 / 模型 / 推理加速 · deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。</description>
-      <pubDate>Wed, 23 Dec 2026 22:15:33 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] colombo-77/Trapman</title>
       <link>https://github.com/colombo-77/Trapman</link>
       <description>Agent / 自动化 · Endless honeypot maze for AI attack agents</description>
       <pubDate>Mon, 28 Dec 2026 20:59:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] farrashaykar/not-just-x</title>
+      <link>https://github.com/farrashaykar/not-just-x</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.</description>
+      <pubDate>Mon, 28 Dec 2026 07:09:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] anomalyco/bleed</title>
+      <link>https://github.com/anomalyco/bleed</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.</description>
+      <pubDate>Tue, 29 Dec 2026 14:47:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] destacalestari56/wan-motion-review</title>
+      <link>https://github.com/destacalestari56/wan-motion-review</link>
+      <description>前沿开源 · Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/</description>
+      <pubDate>Thu, 31 Dec 2026 20:57:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] zeeekh35k/deepseek-pojia</title>
+      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
+      <description>MCP / 协议生态 / 模型 / 推理加速 · deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。</description>
+      <pubDate>Wed, 23 Dec 2026 22:15:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] indahcajames65/wan-video-cost-comparison</title>
+      <link>https://github.com/indahcajames65/wan-video-cost-comparison</link>
+      <description>前沿开源 · Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. </description>
+      <pubDate>Thu, 31 Dec 2026 20:44:38 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] sherwinvishesh/bungee</title>
@@ -84,16 +84,16 @@
       <pubDate>Wed, 23 Dec 2026 04:07:08 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] context-dot-dev/slopsans</title>
-      <link>https://github.com/context-dot-dev/slopsans</link>
-      <description>前沿开源 · An OpenType font that underlines AI clichés as you type. Try it locally in your browser.</description>
-      <pubDate>Tue, 22 Dec 2026 22:20:32 GMT</pubDate>
+      <title>[GitHub] lukaizj/prompt-gallery</title>
+      <link>https://github.com/lukaizj/prompt-gallery</link>
+      <description>模型 / 推理加速 · 27,036 AI image prompts with real previews across 14 categories &amp; 100 subcategories — searchable zero-login static gallery &amp; open data | AI 图像提示词在线画廊</description>
+      <pubDate>Thu, 24 Dec 2026 03:18:41 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] oy-ai/konyok</title>
-      <link>https://github.com/oy-ai/konyok</link>
-      <description>模型 / 推理加速 · Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.</description>
-      <pubDate>Tue, 22 Dec 2026 11:17:45 GMT</pubDate>
+      <title>[GitHub] Motionsites-AI/cinematic-scroll</title>
+      <link>https://github.com/Motionsites-AI/cinematic-scroll</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.</description>
+      <pubDate>Fri, 25 Dec 2026 04:56:32 GMT</pubDate>
     </item>
   </channel>
 </rss>
