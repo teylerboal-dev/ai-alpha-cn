@@ -4,7 +4,7 @@
     <title>AI Alpha CN · 海外 AI 一手信息差日报</title>
     <link>https://teylerboal-dev.github.io/ai-alpha-cn/</link>
     <description>每日自动抓取海外 GitHub 新晋 AI 爆款与 Hacker News 前沿热议，专为中文开发者与独立变现者打造。</description>
-    <lastBuildDate>Fri, 01 Jan 2027 03:54:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:36:50 GMT</lastBuildDate>
     <item>
       <title>[GitHub] yetone/alma</title>
       <link>https://github.com/yetone/alma</link>
@@ -24,10 +24,22 @@
       <pubDate>Wed, 30 Dec 2026 17:21:59 GMT</pubDate>
     </item>
     <item>
+      <title>[GitHub] colombo-77/Trapman</title>
+      <link>https://github.com/colombo-77/Trapman</link>
+      <description>Agent / 自动化 · Endless honeypot maze for AI attack agents</description>
+      <pubDate>Mon, 28 Dec 2026 20:59:58 GMT</pubDate>
+    </item>
+    <item>
       <title>[GitHub] andrew-babo/gflow4ai</title>
       <link>https://github.com/andrew-babo/gflow4ai</link>
       <description>Agent / 自动化 / MCP / 协议生态 · GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.</description>
       <pubDate>Tue, 29 Dec 2026 09:47:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] anomalyco/bleed</title>
+      <link>https://github.com/anomalyco/bleed</link>
+      <description>Agent / 自动化 / MCP / 协议生态 · A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.</description>
+      <pubDate>Tue, 29 Dec 2026 14:47:44 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] AgentlyLabs/OpenFactory</title>
@@ -38,14 +50,8 @@
     <item>
       <title>[GitHub] AliSharjeell/BUADive</title>
       <link>https://github.com/AliSharjeell/BUADive</link>
-      <description>Agent / 自动化 · Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task</description>
+      <description>Agent / 自动化 · an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task</description>
       <pubDate>Fri, 25 Dec 2026 15:26:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] colombo-77/Trapman</title>
-      <link>https://github.com/colombo-77/Trapman</link>
-      <description>Agent / 自动化 · Endless honeypot maze for AI attack agents</description>
-      <pubDate>Mon, 28 Dec 2026 20:59:58 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] farrashaykar/not-just-x</title>
@@ -54,22 +60,10 @@
       <pubDate>Mon, 28 Dec 2026 07:09:24 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] anomalyco/bleed</title>
-      <link>https://github.com/anomalyco/bleed</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.</description>
-      <pubDate>Tue, 29 Dec 2026 14:47:44 GMT</pubDate>
-    </item>
-    <item>
       <title>[GitHub] destacalestari56/wan-motion-review</title>
       <link>https://github.com/destacalestari56/wan-motion-review</link>
       <description>前沿开源 · Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/</description>
       <pubDate>Thu, 31 Dec 2026 20:57:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>[GitHub] zeeekh35k/deepseek-pojia</title>
-      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
-      <description>MCP / 协议生态 / 模型 / 推理加速 · deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。</description>
-      <pubDate>Wed, 23 Dec 2026 22:15:33 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] indahcajames65/wan-video-cost-comparison</title>
@@ -78,16 +72,22 @@
       <pubDate>Thu, 31 Dec 2026 20:44:38 GMT</pubDate>
     </item>
     <item>
-      <title>[GitHub] sherwinvishesh/bungee</title>
-      <link>https://github.com/sherwinvishesh/bungee</link>
-      <description>Agent / 自动化 / MCP / 协议生态 · The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.</description>
-      <pubDate>Wed, 23 Dec 2026 04:07:08 GMT</pubDate>
+      <title>[GitHub] toyxyz/Anime-Character-AI-Guide</title>
+      <link>https://github.com/toyxyz/Anime-Character-AI-Guide</link>
+      <description>Agent / 自动化 · A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.</description>
+      <pubDate>Wed, 30 Dec 2026 08:02:13 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] lukaizj/prompt-gallery</title>
       <link>https://github.com/lukaizj/prompt-gallery</link>
       <description>模型 / 推理加速 · 27,036 AI image prompts with real previews across 14 categories &amp; 100 subcategories — searchable zero-login static gallery &amp; open data | AI 图像提示词在线画廊</description>
       <pubDate>Thu, 24 Dec 2026 03:18:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>[GitHub] hmason/pretraining-handbook</title>
+      <link>https://github.com/hmason/pretraining-handbook</link>
+      <description>模型 / 推理加速 · Training an LLM from scratch: a pre-training handbook</description>
+      <pubDate>Thu, 24 Dec 2026 22:13:59 GMT</pubDate>
     </item>
     <item>
       <title>[GitHub] Motionsites-AI/cinematic-scroll</title>

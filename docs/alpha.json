@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:54:43.764Z",
+  "generatedAt": "2027-01-02T03:36:50.300Z",
   "counts": {
     "github": 15,
     "hn": 0,
@@ -13,9 +13,9 @@
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
       "language": "Go",
-      "stars": 8489,
+      "stars": 8620,
       "points": 0,
-      "comments": 1332,
+      "comments": 1394,
       "publishedAt": "2026-12-24T12:09:19Z",
       "tags": [
         "Agent / 自动化"
@@ -29,9 +29,9 @@
       "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "language": "JavaScript",
-      "stars": 5954,
+      "stars": 6416,
       "points": 0,
-      "comments": 281,
+      "comments": 439,
       "publishedAt": "2026-12-25T22:36:33Z",
       "tags": [
         "MCP / 协议生态"
@@ -45,7 +45,7 @@
       "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "language": "Python",
-      "stars": 4063,
+      "stars": 5374,
       "points": 0,
       "comments": 2,
       "publishedAt": "2026-12-30T17:21:59Z",
@@ -56,65 +56,15 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1516403733",
-      "source": "GitHub",
-      "title": "andrew-babo/gflow4ai",
-      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "language": "TypeScript",
-      "stars": 2159,
-      "points": 0,
-      "comments": 2,
-      "publishedAt": "2026-12-29T09:47:29Z",
-      "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1510296720",
-      "source": "GitHub",
-      "title": "AgentlyLabs/OpenFactory",
-      "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "url": "https://github.com/AgentlyLabs/OpenFactory",
-      "language": "JavaScript",
-      "stars": 1520,
-      "points": 0,
-      "comments": 3,
-      "publishedAt": "2026-12-24T15:28:49Z",
-      "tags": [
-        "Agent / 自动化",
-        "AI 编程工具"
-      ],
-      "alphaScore": 100
-    },
-    {
-      "id": "gh-1511521243",
-      "source": "GitHub",
-      "title": "AliSharjeell/BUADive",
-      "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-      "url": "https://github.com/AliSharjeell/BUADive",
-      "language": "Rust",
-      "stars": 1458,
-      "points": 0,
-      "comments": 34,
-      "publishedAt": "2026-12-25T15:26:17Z",
-      "tags": [
-        "Agent / 自动化"
-      ],
-      "alphaScore": 100
-    },
-    {
       "id": "gh-1515697284",
       "source": "GitHub",
       "title": "colombo-77/Trapman",
       "summary": "Endless honeypot maze for AI attack agents",
       "url": "https://github.com/colombo-77/Trapman",
       "language": "JavaScript",
-      "stars": 1425,
+      "stars": 2548,
       "points": 0,
-      "comments": 16,
+      "comments": 43,
       "publishedAt": "2026-12-28T20:59:58Z",
       "tags": [
         "Agent / 自动化"
@@ -122,16 +72,16 @@
       "alphaScore": 100
     },
     {
-      "id": "gh-1514758103",
+      "id": "gh-1516403733",
       "source": "GitHub",
-      "title": "farrashaykar/not-just-x",
-      "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
-      "url": "https://github.com/farrashaykar/not-just-x",
-      "language": "JavaScript",
-      "stars": 1176,
+      "title": "andrew-babo/gflow4ai",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "language": "TypeScript",
+      "stars": 2179,
       "points": 0,
       "comments": 2,
-      "publishedAt": "2026-12-28T07:09:24Z",
+      "publishedAt": "2026-12-29T09:47:29Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
@@ -145,10 +95,60 @@
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "url": "https://github.com/anomalyco/bleed",
       "language": "Multi",
-      "stars": 1141,
+      "stars": 2154,
       "points": 0,
-      "comments": 9,
+      "comments": 22,
       "publishedAt": "2026-12-29T14:47:44Z",
+      "tags": [
+        "Agent / 自动化",
+        "MCP / 协议生态"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1510296720",
+      "source": "GitHub",
+      "title": "AgentlyLabs/OpenFactory",
+      "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "language": "JavaScript",
+      "stars": 1718,
+      "points": 0,
+      "comments": 0,
+      "publishedAt": "2026-12-24T15:28:49Z",
+      "tags": [
+        "Agent / 自动化",
+        "AI 编程工具"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1511521243",
+      "source": "GitHub",
+      "title": "AliSharjeell/BUADive",
+      "summary": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "language": "Rust",
+      "stars": 1690,
+      "points": 0,
+      "comments": 23,
+      "publishedAt": "2026-12-25T15:26:17Z",
+      "tags": [
+        "Agent / 自动化"
+      ],
+      "alphaScore": 100
+    },
+    {
+      "id": "gh-1514758103",
+      "source": "GitHub",
+      "title": "farrashaykar/not-just-x",
+      "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "language": "JavaScript",
+      "stars": 1207,
+      "points": 0,
+      "comments": 2,
+      "publishedAt": "2026-12-28T07:09:24Z",
       "tags": [
         "Agent / 自动化",
         "MCP / 协议生态"
@@ -162,29 +162,12 @@
       "summary": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
       "url": "https://github.com/destacalestari56/wan-motion-review",
       "language": "Multi",
-      "stars": 995,
+      "stars": 979,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-31T20:57:16Z",
       "tags": [
         "前沿开源"
-      ],
-      "alphaScore": 99
-    },
-    {
-      "id": "gh-1509303712",
-      "source": "GitHub",
-      "title": "zeeekh35k/deepseek-pojia",
-      "summary": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。",
-      "url": "https://github.com/zeeekh35k/deepseek-pojia",
-      "language": "Python",
-      "stars": 970,
-      "points": 0,
-      "comments": 2,
-      "publishedAt": "2026-12-23T22:15:33Z",
-      "tags": [
-        "MCP / 协议生态",
-        "模型 / 推理加速"
       ],
       "alphaScore": 98
     },
@@ -195,7 +178,7 @@
       "summary": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
       "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
       "language": "HTML",
-      "stars": 864,
+      "stars": 857,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-31T20:44:38Z",
@@ -205,21 +188,20 @@
       "alphaScore": 97
     },
     {
-      "id": "gh-1508093190",
+      "id": "gh-1517775349",
       "source": "GitHub",
-      "title": "sherwinvishesh/bungee",
-      "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "url": "https://github.com/sherwinvishesh/bungee",
-      "language": "TypeScript",
-      "stars": 856,
+      "title": "toyxyz/Anime-Character-AI-Guide",
+      "summary": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+      "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+      "language": "HTML",
+      "stars": 840,
       "points": 0,
       "comments": 0,
-      "publishedAt": "2026-12-23T04:07:08Z",
+      "publishedAt": "2026-12-30T08:02:13Z",
       "tags": [
-        "Agent / 自动化",
-        "MCP / 协议生态"
+        "Agent / 自动化"
       ],
-      "alphaScore": 97
+      "alphaScore": 96
     },
     {
       "id": "gh-1509545434",
@@ -228,10 +210,26 @@
       "summary": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊",
       "url": "https://github.com/lukaizj/prompt-gallery",
       "language": "JavaScript",
-      "stars": 688,
+      "stars": 762,
       "points": 0,
       "comments": 0,
       "publishedAt": "2026-12-24T03:18:41Z",
+      "tags": [
+        "模型 / 推理加速"
+      ],
+      "alphaScore": 95
+    },
+    {
+      "id": "gh-1510680442",
+      "source": "GitHub",
+      "title": "hmason/pretraining-handbook",
+      "summary": "Training an LLM from scratch: a pre-training handbook",
+      "url": "https://github.com/hmason/pretraining-handbook",
+      "language": "Python",
+      "stars": 738,
+      "points": 0,
+      "comments": 1,
+      "publishedAt": "2026-12-24T22:13:59Z",
       "tags": [
         "模型 / 推理加速"
       ],
@@ -244,7 +242,7 @@
       "summary": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
       "url": "https://github.com/Motionsites-AI/cinematic-scroll",
       "language": "JavaScript",
-      "stars": 681,
+      "stars": 729,
       "points": 0,
       "comments": 1,
       "publishedAt": "2026-12-25T04:56:32Z",
@@ -252,7 +250,7 @@
         "Agent / 自动化",
         "MCP / 协议生态"
       ],
-      "alphaScore": 93
+      "alphaScore": 94
     }
   ]
 }
